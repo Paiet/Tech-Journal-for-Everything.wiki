@@ -308,13 +308,13 @@ Install the MultiChain Web Demo interface:
 
 Build your KALI machine:
 
-Download the latest stable version of KALI and install. We use a variety of the tools from the Kali desktop in the show, but they are selected and configured as needed during the demonstration, so all you need to do is have Kali installed and networked, and you are all set.
+Download the latest stable version of KALI and install. We use a variety of the tools from the Kali desktop, but they are selected and configured as needed during the demonstration, so all you need to do is have Kali installed and networked, and you are all set.
 
 NOTE: Use the default installation parameters and use the root user and default password of toor for the Kali installation.
 
 Build you OPNSense machine:
 
-Download the latest stable version of OPNSense and install. We will configure the OPNSense installation as part of the demonstration during the show.
+Download the latest stable version of OPNSense and install. We will configure the OPNSense installation as part of the demonstration I'll get to at some point 👍.
 
 NOTE: Use the default installation parameters and use the root user and default password of opnsense for the installation.
 
