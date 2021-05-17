@@ -6,7 +6,7 @@ You access the VMware Host Client at:
 
 https://host-name/ui or https://host-IP-address/ui
 
-1.  vSphere Client - current version is an HTML5-based client that can be used alongside the vSphere Web Client.
+2.  vSphere Client - current version is an HTML5-based client that can be used alongside the vSphere Web Client.
 
 You access the vSphere Client at: https://your_vCSA/ui
 
