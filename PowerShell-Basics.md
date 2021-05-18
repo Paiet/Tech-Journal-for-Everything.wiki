@@ -20,3 +20,34 @@
 -   Finding Commands
     -   An asterisk is the wildcard character
     -   `Get-Command *smb*`
+
+### Basic Syntax and Help Pt 2
+
+-   Getting help
+
+    -   `Get-Help`
+    -   `Update-Help`
+    -   `Get-Help <command>`
+    -   `Get-Help <command> | more`
+-   Deciphering Get-Help output
+
+    -   `[ ]` indicates a *Parameter*
+
+    -   `< >` indicates a *DataType* to be provided
+
+    -   Optional Parameters
+
+        -   The two are grouped together
+        -   `[-Name <string>]`
+        -   `[[-Name] <string>]`
+    -   Required Parameters
+
+        -   The two are separate
+        -   `[-Name] <string>`
+    -   More help
+
+        -   To see examples `-examples`
+        -   More information `-detailed`
+        -   Technical information `-full`
+        -   Online help `-online`
+        -   Readability `-ShowWindow`
