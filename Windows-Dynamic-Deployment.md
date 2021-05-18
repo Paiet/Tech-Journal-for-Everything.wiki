@@ -31,3 +31,24 @@
             -   Enrolled in a mobile device management (MDM)
             -   No additional user interaction
             -   MDM solution can finish configuring the device as needed
+
+### Windows Dynamic Deployment Pt 2
+
+-   [Provisioning packages](https://docs.microsoft.com/en-us/windows/configuration/provisioning-packages/provisioning-packages)
+    -   Self-contained package
+    -   Contains configuration, settings, and apps that need to be applied to a machine
+    -   Deployed to new PCs through a variety of means
+
+```
+Install Windows Configuration Designer
+Create minimal provisioning package
+Use New-IsoFile (download from gallery)
+    https://gallery.technet.microsoft.com/scriptcenter/New-ISOFile-function-a8deeffd#content
+Using provision02
+    Start VM, stop on first OOBE screen (language selection)
+    Mount aadjoin.iso (created ^)
+    Press Windows key 5 times
+    Install package
+    After reboot, go to Start > Settings > Accounts > Access work or school
+    Show connected to Azure AD
+```
