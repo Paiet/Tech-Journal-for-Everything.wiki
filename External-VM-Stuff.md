@@ -6,7 +6,7 @@ Identify the reasons why an organization needs to create virtual machines.
 
 Define the steps necessary to create a virtual machine using the Host Client.
 
-### External Resources:
+### Notes:
 
 You have many options for creating and deploying virtual machines. You can create a single virtual machine and install a guest operating system and VMware Tools on it. You can clone an existing virtual machine or convert it to a template. You can also deploy OVF or OVA templates.
 
