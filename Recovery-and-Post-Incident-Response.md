@@ -1,0 +1,40 @@
+Recovery and Post-Incident Response
+-----------------------------------
+
+- Containment techniques
+
+-   Segmentation
+    -   Create VLAN for quarantine
+    -   Firewall rules
+-   Isolation
+    -   Host isolation
+        -   No communication with other hosts on the network
+            -   Although not completely disconnected
+        -   Bypass firewall or just create rules to completely isolate
+    -   Attacker isolation
+        -   Honeypot
+        -   Sandbox
+-   Removal
+    -   Completely disconnect affected system
+-   Reverse engineering - Eradication techniques
+-   NIST SP 800-88
+    -   https://ws680.nist.gov/publication/get_pdf.cfm?pub_id=50819
+-   FBI Disposal of Media Policy and Procedures
+    -   https://www.fbi.gob/file-repository/disposal-of-media-policy-and-procedures.pdf/view
+-   Sanitization
+    -   Clear
+        -   Overwriting
+        -   Minimum 3x overwrite with 1's and 0's or both
+        -   Cryptographic overwrites
+    -   Purge
+        -   Degaussing
+        -   Strong magnetic fields
+    -   Destroy
+        -   Disintegration, Incineration, Pulverization, and/or Melting
+        -   Shredding
+        -   Typically outsourced
+-   Reconstruction/reimage
+    -   Reinstall the OS
+    -   Use imaging software to recover OS
+    -   Proper corrective steps must be taken if system was compromised by exploiting vuln in OS or app in image
+-   Secure disposal
