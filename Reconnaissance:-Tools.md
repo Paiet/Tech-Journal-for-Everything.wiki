@@ -21,3 +21,16 @@ Reconnaissance: Tools Pt.1
     -   Established connections are most interesting
     -   Great for tracking down malware connections you may not be aware of
     -   DEMO: `netstat -a`
+
+Reconnaissance: Tools Pt.2
+--------------------------
+
+-   Packet analyzer
+    -   Wireshark
+    -   TCPDUMP
+    -   Can grab any interesting clear-text information
+        -   Telnet/FTP traffic
+    -   Sometimes you see apps/services looking for a connection
+        -   Kind of a "reverse" connection
+    -   `tcpdump -i eth1 -XX tcp port 23 -s 0 -w test.pcap`
+    -   Demo wireshark reading *topsecret.txt* on Metasploitable
