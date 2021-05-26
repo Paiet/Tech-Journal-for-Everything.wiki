@@ -1,7 +1,5 @@
-Recovery and Post-Incident Response
------------------------------------
-
-- Containment techniques
+Containment techniques
+----------------------
 
 -   Segmentation
     -   Create VLAN for quarantine
