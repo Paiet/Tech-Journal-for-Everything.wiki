@@ -22,3 +22,24 @@ Forensic Suites and Utilities
                 -   `dd if=/dev/sdX of=/dev/sdY bs=64K conv=noerror,sync status=progress`
         -   FTK Imager Lite
             -   Runs in Windows
+Forensic Suites and Utilities Pt.2
+----------------------------------
+
+-   Data carving
+    -   The discovery of hidden data in the "slack space" of a filesystem
+        -   Data can be purposely hidden
+        -   Could be data remnants
+    -   Foremost
+        -   `foremost -t doc,jpg,pdf,xls -i /root/RHINO/RHINOUSB.dd`
+    -   Bulk Extractor
+        -   `bulk_extractor -S jpeg_carve_mode=2 RHINO/RHINOUSB.dd -o /root/RHINO`
+-   Alternate Data Streams(ADS)
+    -   "Hidden" data in NTFS
+    -   `C:\> notepad.exe test.txt:hidden.txt`
+        -   Notepad will open `hidden.txt` first
+            -   Save secret data
+            -   Close notepad
+        -   Use notepad to save data to `test.txt`
+        -   Perform `dir`
+            -   Notice you don't see `hidden.txt`
+        -   Perform `dir /R`
