@@ -22,6 +22,7 @@ Forensic Suites and Utilities
                 -   `dd if=/dev/sdX of=/dev/sdY bs=64K conv=noerror,sync status=progress`
         -   FTK Imager Lite
             -   Runs in Windows
+
 Forensic Suites and Utilities Pt.2
 ----------------------------------
 
@@ -43,6 +44,7 @@ Forensic Suites and Utilities Pt.2
         -   Perform `dir`
             -   Notice you don't see `hidden.txt`
         -   Perform `dir /R`
+
 Forensic Suites and Utilities Pt.3
 ----------------------------------
 
@@ -67,6 +69,7 @@ Forensic Suites and Utilities Pt.3
 -   Hashing utilities
     -   md5sum
     -   shasum
+
 Forensic Suites and Utilities Pt.4
 ----------------------------------
 
