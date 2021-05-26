@@ -71,3 +71,81 @@ Compensating Controls and Architecture Pt.2
         -   Losing critical worker could...
             -   Deprive company of expert skill sets
             -   Cause important tasks to be neglected/not done
+
+Compensating Controls and Architecture Pt.3
+-------------------------------------------
+
+-   Processes
+    -   Continual improvement
+        -   Ensures that processes never become outdated
+    -   Scheduled reviews
+    -   Retirement of processes
+        -   Why retire a process?
+            -   Relevancy
+            -   Redundancy
+            -   New/Better policy took its place
+-   Technologies
+    -   Automated reporting
+    -   Security appliances
+        -   Firewalls
+        -   IDS/IPS
+        -   Web App Firewall
+        -   UTM (Unified Threat Management)
+        -   NGVW (NextGen Firewall)
+    -   Security suites
+        -   AV/AntiMalware
+            -   Kaspersky
+            -   Symantec
+            -   Sophos
+        -   Centralized management
+            -   Client deployment
+            -   Health status
+            -   Reporting
+            -   Dashboards
+            -   Task management
+    -   Outsourcing
+        -   Security as a Service (SECaaS)
+            -   Subscription based security
+                -   Local install not required
+                    -   Agent install may be required
+                -   All the oldies but goldies
+                    -   AV, Data Protection, Email, IDS, etc.
+                        -   https://www.virustotal.com/#/home/upload
+    -   Cryptography
+        -   Secures data at rest and on the wire
+        -   Look at how encryption is deployed
+            -   Are there any points at which data is left unencrypted as it travels
+                -   Cashes
+                -   Buffers
+            -   Encryption should be end to end
+        -   Protect private keys
+-   Other security concepts
+    -   Network design
+        -   Traditional On-Prem services
+        -   Cloud connectivity / Remote Connectivity
+            -   SaaS
+            -   PaaS
+            -   Security concerns
+                -   Underlying hardware and OS security is up to Service Provider
+                -   Some security controls can be afforded the client
+                    -   AWS Security Group
+        -   Directly Connected Remote Network
+            -   Cloud service (IaaS) that VPNs into Local environment
+                -   Provide failover VPN link if possible
+    -   Network segmentation
+        -   Separation of secure networks from insecure/less secure networks
+        -   Devices that help with this
+            -   Switches
+            -   Routers
+            -   Firewalls
+        -   Switches
+            -   Create VLANs on internal networks
+            -   Multilayer switches can provide traffic control with ACLs
+        -   Routers
+            -   Provide us with ACLs for controlling network traffic
+        -   Firewall
+            -   Single Firewall
+                -   Sits between DMZ and Internal network
+            -   Multi-Interface Firewall
+                -   Service-leg DMZ
+            -   Multi-Firewall
