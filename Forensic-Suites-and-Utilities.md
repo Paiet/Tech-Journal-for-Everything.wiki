@@ -67,3 +67,63 @@ Forensic Suites and Utilities Pt.3
 -   Hashing utilities
     -   md5sum
     -   shasum
+Forensic Suites and Utilities Pt.4
+----------------------------------
+
+-   OS and process analysis
+    -   Task Manager
+    -   Sysinternals
+        -   pslist
+    -   top/htop
+    -   ps -aux
+    -   System Monitor
+-   Mobile device forensics
+    -   Extraction types
+        -   Manual Extraction
+            -   As the name implies
+            -   Prone to human error
+            -   Takes time
+        -   Logical Extraction
+            -   Much like working with FTK or Autopsy
+            -   Simple/Easy
+        -   Hex Dumping
+            -   Device connects to workstation
+            -   Software instructs device to dump memory to workstation
+            -   Can see deleted files and unused space
+        -   Chip Off
+            -   Remove device memory chip
+            -   Dump memory to image and read from image
+            -   High level of expertise
+        -   Micro Read
+            -   Read the chip logic gates with electron microscope
+                -   Convert 1's and 0's into ASCII
+            -   High level of expertise
+            -   $$$$$
+    -   GrayKey
+    -   https://www.secureview.us
+-   Password crackers
+    -   John the Ripper
+    -   Cain and Able
+    -   0phcrack
+    -   NTLM hash generator
+        -   https://www.tobtu.com/lmntlm.php
+-   Cryptography tools
+    -   Password crackers
+    -   Decode "packers"
+        -   base64
+-   Log viewers
+    -   Wireshark
+        -   .pcap files
+        -   tcpdump .log files
+            -   Find FTP-DATA from RHINO
+                -   FF D8 is jpg lossy compression signature
+                -   Follow TCP stream
+                -   Change format to hexdump
+                -   Highlight FF D8
+                    -   "Magic Number"
+                    -   jpeg start with 0xFFD8 and ends with 0xFFD9
+                -   Change format to RAW
+                -   Save as file.jpg
+    -   Windows Event Viewer
+    -   Syslogs
+    -   SIEM
