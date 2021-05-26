@@ -44,7 +44,7 @@ Common Vulnerabilities Pt.2
         -   Server responds with ServerHello message
             -   Defines the cipher that will be used for the conversation
             -   Typically uses the most secure cipher that both client and server support
-    -   `nmap --script ssl-cert,ssl-enum-ciphers -n -p 443 itpro.tv`
+    -   `nmap --script ssl-cert,ssl-enum-ciphers -n -p 443 nicholas.com`
 -   Certificate issues
     -   Cert name and Server Name mismatch
         -   Could be a fake cert taken from a legit site
