@@ -7,12 +7,16 @@ Cool Stuff:
 - [Common Vulnerabilities](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Common-Vulnerabilities)
 - [Compensating Controls and Architecture](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Compensating-Controls-and-Architecture)
 - [Identity and Access Management (IAM)](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Identity-and-Access-Management-(IAM))
+- [Scan Results Verification](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Scan-Results-Verification)
 - [Forensics Toolkit](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Forensics-Toolkit)
 - [Forensic Suites and Utilities](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Forensic-Suites-and-Utilities)
 - [Incident Response Plan](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Incident-Response-Plan)
 - [Indicator of Compromise: Network Symptoms](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Indicator-of-Compromise:-Network-Symptoms)
 - [Recovery and Post Incident Response](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Recovery-and-Post-Incident-Response)
+- [Security Architectures and Toolsets](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security-Architectures-and-Toolsets)
+- [Security Tools and Technologies](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security-Tools-and-Technologies)
 - [CSIRT Roles and Communication](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/CSIRT-Roles-and-Communication)
+- [Software Development Security](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Software-Development-Security)
 
 Linux Security:
 ---------------
