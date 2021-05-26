@@ -34,3 +34,41 @@ Reconnaissance: Tools Pt.2
         -   Kind of a "reverse" connection
     -   `tcpdump -i eth1 -XX tcp port 23 -s 0 -w test.pcap`
     -   Demo wireshark reading *topsecret.txt* on Metasploitable
+
+Reconnaissance: Tools Pt.3
+--------------------------
+
+-   IDS/IPS
+    -   Snort (p.418-420)
+        -   DEMO:
+
+        ```
+        sudo snort -A  console -i [adapter] -u snort -g snort -c /etc/snort/snort.conf
+        NMAP -sS and -sX FROM ANOTHER PC
+        CTRL+P to stop snort
+        sudo snort -r /var/log/snort/snort.log.xxxxxxxx
+
+        ```
+
+    -   Bro
+    -   Cisco Firepower
+-   HIDS/NIDS
+-   Firewall rule-based and logs
+    -   IPtables
+        -   Create rule to Block ICMP traffic coming in on eth1
+        -   Create rule to log iptables
+        -   `iptables -I INPUT -j LOG`
+            -   must be in good order
+            -   Check `/var/log/kern.log`
+    -   Cisco (use practicelabs)
+        -   ACLs
+
+            ```
+            ip access-list extended BLOCKPING
+            deny icmp any host 10.1.1.1 eq echo-reply
+            permit ip any any
+            int fa0/0
+
+            ```
+
+        -   Logging ip access-group BLOCKPING in
