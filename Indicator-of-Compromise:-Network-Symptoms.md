@@ -1,3 +1,6 @@
+Indicator of Compromise: Network Symptoms
+-----------------------------------------
+
 - Common network-related symptoms
 
 -   Bandwidth consumption
@@ -73,3 +76,44 @@
     -   Remediation
         -   IPS
         -   Firewalling
+
+Indicator of Compromise: Host and Application Symptoms
+------------------------------------------------------
+
+- Common host-related symptoms
+
+-   Most of these symptoms are malware related
+    -   Processor consumption
+        -   Resmon
+        -   Task Manager
+        -   htop
+    -   Memory consumption
+        -   Resmon
+        -   Task Manager
+        -   htop
+    -   Drive capacity consumption
+        -   Windows explorer
+        -   df -h
+    -   Unauthorized software
+        -   torrents
+        -   games
+        -   Use centralized management to enforce software
+            -   SCCM
+            -   Group Policy
+        -   AV/Anti-malware
+            -   Detects malicious software
+                -   Weatherbug
+        -   Application Whitelisting/Blacklisting
+    -   Malicious processes
+    -   Unauthorized changes
+    -   Unauthorized privileges
+    -   Data exfiltration
+
+- Common application-related symptoms
+
+-   Anomalous activity
+-   Introduction of new accounts
+-   Unexpected output
+-   Unexpected outbound communication
+-   Service interruption
+-   Memory overflows
