@@ -72,3 +72,25 @@ Reconnaissance: Tools Pt.3
             ```
 
         -   Logging ip access-group BLOCKPING in
+
+Reconnaissance: Tools Pt.4
+--------------------------
+
+-   Syslog
+    -   Log aggregation
+        -   Multiple systems can send logs to a Syslog Server
+        -   Centralized log management
+        -   Linux
+            -   `/etc/rsyslog.conf`
+            -   Setup server to allow connections
+            -   Setup client to push logs to server
+            -   Restart rsyslog on both client and server
+        -   Can be setup on Windows with 3rd party software
+            -   Kiwi Syslog
+-   Vulnerability scanner
+    -   Nikto
+    -   NMAP
+    -   Burp Pro
+    -   ZAP
+    -   OpenVAS
+    -   Nessus
