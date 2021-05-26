@@ -92,3 +92,34 @@ Security Tools and Technologies Pt.2
     -   Burp Suite
     -   Zap
     -   Vega
+
+Security Tools and Technologies Pt.3
+------------------------------------
+
+- Exploit
+
+-   Interception proxy
+    -   Burp Suite
+    -   Zap
+    -   Vega
+-   Exploit framework
+    -   Metasploit
+    -   Nexpose
+-   Fuzzers
+    -   Untidy
+    -   Peach Fuzzer
+    -   Microsoft SDL File/Regex Fuzzer - Forensics
+-   Forensic suites
+    -   EnCase
+    -   FTK
+    -   Helix
+    -   Sysinternals
+    -   Cellebrite
+-   Hashing
+    -   MD5sum
+    -   SHAsum
+-   Password cracking
+    -   John the Ripper
+    -   Cain & Abel
+-   Imaging
+    -   DD
