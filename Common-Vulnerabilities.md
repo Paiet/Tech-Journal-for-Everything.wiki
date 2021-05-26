@@ -122,3 +122,44 @@ Common Vulnerabilities Pt.4
     -   Session Hijacking
     -   Man-In-The-Middle
     -   DoS
+
+Common Vulnerabilities Pt.5
+---------------------------
+
+- Virtual infrastructure
+
+-   VM Escape
+-   Virtual hosts
+    -   Patching
+-   Virtual networks
+    -   Same as real networks
+-   Management interface
+    -   Super sensitive
+    -   Employ strong authentication/access Methods
+        -   2FA/MFA
+        -   Firewall/ACLs
+        -   No public access
+        -   Jump Box/SAW - Mobile devices
+-   Malware
+-   Device vulns
+    -   Unpatched OS
+    -   Jailbroken/Rooted
+        -   Allows sideloaded apps
+        -   Could install malware
+-   Lost/Stolen
+    -   Taken everywhere (hence the term "mobile")
+    -   Inviting target for thieves
+    -   70million smartphones lost each year
+        -   Only 7% recovery
+-   Communication interception
+    -   They tend to get connected to insecure networks - Interconnected networks - Virtual Private Networks (VPNs)
+-   Check for current patching
+-   Check for use of insecure ciphers - Industrial Control Systems (ICSs) and SCADA devices
+-   Buffer overflows
+-   Authentication bypass
+-   Hard-coded creds
+-   Insecure protocols/Cleartext data
+-   CSRF
+-   XSS
+-   Unrestricted File Upload
+-   SQLi
