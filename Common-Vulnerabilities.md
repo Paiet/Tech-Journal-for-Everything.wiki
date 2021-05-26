@@ -103,3 +103,22 @@ Common Vulnerabilities Pt.3
             -   Destination IP address: broadcast
             -   Source IP address: 192.168.55.204
             -   Outgoing interface: eth1
+
+Common Vulnerabilities Pt.4
+---------------------------
+
+-   Wireless AP
+    -   No security or poor security
+        -   Still using default settings
+            -   SSID
+            -   Username:Password
+        -   Employing weak password
+        -   Employing weak encryption
+    -   Insecure physical access
+        -   Located in break room on top of cabinet
+    -   Rogue Access Points
+        -   Users unintentionally send sensitive data through Rouge AP
+    -   Evil Twin
+    -   Session Hijacking
+    -   Man-In-The-Middle
+    -   DoS
