@@ -24,3 +24,50 @@
 -   Event logs
     -   Logon success Event ID 4624
     -   Logon Failure Event ID 4625
+
+Compensating Controls and Architecture Pt.2
+-------------------------------------------
+
+- Defense in depth
+
+-   Personnel
+    -   Training
+        -   Security Awareness Training
+    -   Dual control
+        -   Missile Keys ala Wargames
+        -   Takes cooperation before action occurs
+            -   Limits accidents
+            -   Safeguards sensitive/critical processes from threat actor
+    -   Separation of duties
+        -   Cuts down on abuse
+    -   Cross training
+        -   Allows for the loss of personnel without disrupting productivity
+            -   Vacation
+            -   Sick/Maternity leave
+            -   Sabbatical
+            -   Resignation/Termination
+    -   Mandatory vacation
+        -   Allows you to discover malfeasance
+            -   Any issues will become apparent to anyone that is covering duties for vacationing employee
+        -   Very effective when combined with Separation of Duties
+    -   Third party/consultants
+        -   Common example is Cloud Services
+        -   Now it's "THEIR" problem? (Maybe/in some instances)
+        -   Considerations
+            -   Sufficient background investigation
+            -   Arrange proper access to necessary networks and/or systems
+            -   Data
+                -   Encryption?
+                -   Shared or dedicated storage?
+                -   Any sharing of resources with other customers
+            -   Employee Hiring Standards
+                -   Vigorous background checks?
+            -   Incident Response and Notifications
+                -   When and how will you be notified in case of an incident?
+    -   Succession planning
+        -   How to handle the sudden loss of a critical worker or manager/supervisor
+            -   Cross training
+            -   Keep potential replacements in mind
+        -   Losing critical worker could...
+            -   Deprive company of expert skill sets
+            -   Cause important tasks to be neglected/not done
