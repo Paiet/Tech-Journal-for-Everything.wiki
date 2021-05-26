@@ -43,3 +43,27 @@ Forensic Suites and Utilities Pt.2
         -   Perform `dir`
             -   Notice you don't see `hidden.txt`
         -   Perform `dir /R`
+Forensic Suites and Utilities Pt.3
+----------------------------------
+
+-   Memory dumps
+    -   Allows you to see what was in volatile memory before you shut down victim machine and lose it
+        -   Encryption keys
+        -   Malware discovery
+    -   How to dump memory
+        -   Linux
+            -   `memdump`
+            -   `dd if=/dev/(f)mem of=/tmp/dump.dd`
+        -   Windows
+            -   FTK
+            -   Autopsy
+    -   Volatility
+        -   man file
+
+-   Chain of custody
+    -   Maintaining the integrity of the gathered evidence
+    -   Chain of custody forms
+    -   Barcodes
+-   Hashing utilities
+    -   md5sum
+    -   shasum
