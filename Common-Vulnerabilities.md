@@ -65,3 +65,41 @@ Common Vulnerabilities Pt.2
 -   Internal IP Disclosure
     -   Helps attackers map internal systems behind firewall
     -   Can see these show up in HTTP headers
+
+Common Vulnerabilities Pt.3
+---------------------------
+
+- Network appliances
+
+-   Load balancers
+-   Firewalls
+-   Routers
+    -   OS/Firmware vulnerabilities
+        -   CVE-2018-0101
+            -   RCE and/or DoS
+            -   https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2018-0101
+    -   Misconfigurations
+    -   No/Weak Security
+        -   passwords
+        -   encryption
+-   Switches
+    -   VLAN Double-Tagging
+        -   Adding an additional VLAN tag to Ethernet frame
+        -   Allows you to perform VLAN Hopping attack
+        -   Attacker must be on native VLAN
+    -   VLAN Hopping
+        -   Because of double-tagged frame
+            -   SwitchA receives double-tagged frame and strips off first tag
+                -   Native VLAN is not retagged
+            -   SwitchA forwards frame to SwitchB over trunk link
+            -   SwitchB sees tag for desired VLAN and forwards frame to victim
+    -   Craft attack with Scapy
+        -   `sendp(Ether(dst='ff:ff:ff:ff:ff:ff', src='00:50:56:39:25:60')/Dot1Q(vlan=1)/Dot1Q(vlan=20)/ IP(dst='255.255.255.255', src='192.168.1.204')/ICMP(), iface='eth1')`
+        -   Breakdown of commands
+            -   Source MAC address: 00:50:56:39:25:60
+            -   Destination MAC address: broadcast
+            -   Inner VLAN tag 20
+            -   Outer VLAN tag 1
+            -   Destination IP address: broadcast
+            -   Source IP address: 192.168.55.204
+            -   Outgoing interface: eth1
