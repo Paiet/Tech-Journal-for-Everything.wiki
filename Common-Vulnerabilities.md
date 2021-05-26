@@ -2,13 +2,12 @@ Common Vulnerabilities Pt.1
 ---------------------------
 
 - Servers/Endpoints
-
--   Missing Patches
--   Unsupported OS and/or Apps
--   Buffer Overflows
--   Priv Esc
--   Arbitrary Code Execution
-    -   Remote Code Execution
+    -   Missing Patches
+    -   Unsupported OS and/or Apps
+    -   Buffer Overflows
+    -   Priv Esc
+    -   Arbitrary Code Execution
+      -   Remote Code Execution
         -   Shellshock Demo
             -   In "User Agent" field
             -   Test for Shellshock
