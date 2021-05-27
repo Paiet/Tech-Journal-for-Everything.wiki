@@ -171,10 +171,10 @@
     -   Allow access to a service by subnet + `sshd : 192.168.0.0/255.255.255.0` + or + `sshd : 192.168.0.0/24` + or + `sshd : 192.168.0.`
     -   Deny access to a service by hostname
         -   `vi /etc/hosts.deny`
-            -   `sshd : dons-laptop.lab.itpro.tv`
+            -   `sshd : Nicks-laptop.lab.Champlain.edu`
     -   Deny access to a service by domain name
         -   `vi /etc/hosts.deny`
-            -   `sshd : .lab.itpro.tv`
+            -   `sshd : .lab.Champlain.edu`
     -   Allow access from only one host
         -   `vi /etc/hosts.allow`
             -   `sshd : 192.168.0.1`
