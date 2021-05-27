@@ -16,5 +16,4 @@
     -   Gradual migration to full cloud
 
 ### External Resources:
-
 -   [What are public, private, and hybrid clouds](https://azure.microsoft.com/en-us/overview/what-are-private-public-hybrid-clouds/)
