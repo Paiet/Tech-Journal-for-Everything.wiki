@@ -16,11 +16,7 @@ Registration Authorities (RA) - assists the CA by verifying the user's identity 
 Certificate Lifecycle (generation through destruction):
 
 ```
-1\. Enrollment - process of obtaining a certificate from a CA by validating your
-
-```
-
-identity. Will need to provide the CA with a copy of your PUBLIC KEY once identity is validated to allow CA to issue the digital certificate on your behalf. Certificate issued is signed by the CA using it's PRIVATE KEY, certifying that they "TRUST" you and includes a copy of your PUBLIC KEY.
+1\. Enrollment - process of obtaining a certificate from a CA by validating your identity. Will need to provide the CA with a copy of your PUBLIC KEY once identity is validated to allow CA to issue the digital certificate on your behalf. Certificate issued is signed by the CA using it's PRIVATE KEY, certifying that they "TRUST" you and includes a copy of your PUBLIC KEY.
 
 ```
 2\. Verification - the process of checking the validity of an issued certificate by using the issuing CA's PUBLIC KEY. You must also check to ensure that the certificate has not been revoked by consulting the CA's Certificate Revocation List (CRL), or the Online Certificate Status Protocol (OCSP).
