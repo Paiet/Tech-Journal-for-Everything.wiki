@@ -271,3 +271,34 @@ Making Decisions: Ifs, Elses, and Switches Subtitle: Introduction to JavaScript
         -   make sure that you have a default case
         -   don't forget the break
         -   Example: Grading Scale?
+
+Working with Loops Subtitle: Introduction to JavaScript
+-------------------------------------------------------
+
+-   What is the purpose of a loop?
+    -   Common Applications
+        -   Games
+        -   Searching through a collection
+-   How can I make a loop?
+    -   `for`:
+        -   standard C style loop
+        -   for(var i = 0; i < end; i += 1){}
+        -   Example: Searching an array for a specific element
+    -   `while`:
+        -   continue until break
+        -   Example: Create an array of numbers from start, to stop, by step
+        -   may never run
+    -   `do while`:
+        -   similar to while but runs at least one time
+    -   `for...in`:
+        -   Iterates over the properties of an object
+        -   Can cause some weirdness with arrays so should be specific to objects
+        -   Properties that you should expect are around
+        -   Example: Gather the keys of an object
+-   What are some things that I should consider when looping?
+    -   Infinite loops
+        -   Wreck your day
+    -   For loops are when you know how many
+    -   While loops are for until something happens
+    -   There are ways to make a for loop and while accomplish the same process.
+    -   Careful: Loop indices are not block scoped (they stay around after the loop is finished)
