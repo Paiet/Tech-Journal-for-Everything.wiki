@@ -111,3 +111,61 @@ Explain the functions and applications of various network devices
         -   Any appliance that facilitates a network connection via a wired media
             -   Hub
             -   Switch
+
+Network Design Pt2
+------------------
+
+-   Content Filter (no Diagram)
+    -   Software or appliance that checks for defined unwanted web or email content and filters it from being passed to the network/host
+    -   Employed by home networks, school networks, and business networks
+        -   Home network users filter adult content to protect children
+        -   School networks filter adult content to protect children and since schools also have employees, it filters for work inappropriate content
+        -   Businesses filter to keep employees productive and to protect employees from offensive materials and/or content that isn't work related
+    -   Government content filtering
+        -   Some governments regulate content that speaks against that establishment or portrays it in an unfavorable way
+        -   They also filter for reasons of national security
+    -   Content filters also block potentially harmful/annoying software
+        -   Spyware
+        -   Adware
+        -   Pop-ups
+-   Load Balancer (Diagram)
+    -   Appliance for aggregating multiple WAN connections for the purpose of distributing traffic evenly across the connections
+        -   Increases reliability and bandwidth
+            -   WAN links can be joined together to increase throughput
+            -   Reliability increases by increasing failure points
+                -   If one line goes down, traffic can continue through the other connected links
+    -   [F5.com "Load Balancing 101: Nuts and Bolts"](https://f5.com/resources/white-papers/load-balancing-101-nuts-and-bolts)
+-   Hub (Diagram)
+    -   Used as a centralized point of connection for connecting network nodes
+    -   Works on Layer 1 of the OSI model
+        -   Twisted-pair Ethernet (10/100/BaseT(X))
+            -   Most common type of network hub
+            -   Uses UTP (Unshielded Twisted Pair) copper cable with RJ45 connectors
+            -   Has multiple RJ45 ports for connecting multiple nodes
+                -   Traffic is broadcast out all ports
+                -   All connected nodes receive the broadcast traffic
+                -   The destination host accepts the traffic and the other hosts drop(ignore) the traffic
+            -   Prone to collisions
+                -   No collision detection or prevention
+    -   Works as a signal repeater
+    -   Not the best solution for networks with more than just a few network nodes
+-   Analog Modem (Diagram)
+    -   Network interface that connects a node to a network using dial-up over the Plain Old Telephone System (POTS) or Publicly Switching Telephone Network (PSTN)
+    -   Has RJ11 ports for connecting to phone lines
+    -   MOdulate/DEModulate (MODEM)
+        -   Modulation is the process of converting the digital signal of the computer into an analog signal so that it can be passed over the telephone system
+        -   Demodulation is the process of the analog signal back
+        -   into a digital signal so the computer system can process it
+    -   Speeds are slow
+        -   Top download speed of 56Kbps
+-   Packet Shaper (Diagram)
+    -   The active delaying or prioritizing of data packets for the purpose of reducing/regulating the demand on bandwidth resources
+    -   Increases overall network performance
+        -   If one user is streaming audio/video and taking up 75% of the available network bandwidth, then only 25% is left for other users
+        -   Packet shaping throttles the bandwidth so that one user can't saturate the connection, but are limited to a certain throughput
+-   VPN Concentrator (Diagram)
+    -   Appliance for facilitating VPN connections from remote sites and/or hosts.
+    -   Usually found where many VPN connections are needed
+    -   Creates, configures, and manages VPN tunnels
+        -   User authentication, host addressing, encryption, and data delivery
+        -   VPN Clients are used to connect to the network through the VPN Concentrator
