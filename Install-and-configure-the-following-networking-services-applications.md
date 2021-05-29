@@ -83,3 +83,46 @@ Install and configure the following networking services/applications
         -   The ability of a host to add a DNS record and change it dynamically
         -   This is especially helpful for DHCP clients
             -   Every time the host acquires a new IP address it can update its DNS record
+
+Install and configure the following networking services/applications Pt2
+------------------------------------------------------------------------
+
+-   Proxy/reverse proxy
+    -   Proxy servers both request and store content on behalf of a requesting host to protect the host
+    -   Forward Proxy server
+        -   The proxy checks to see if it has the requested content in its local cache
+            -   If so, it delivers that content to the requesting host
+            -   If not, it looks at the requester's packet content then generates a new request itself and sends that to the intended destination
+                -   This makes destination host think that the original source host is the proxy server, hiding the real source host info
+    -   Reverse Proxy server
+        -   Instead of proxying outbound requests a reverse proxy handles inbound requests
+        -   This is done to protect servers from outside attack
+        -   Also allows for load balancing
+    -   Web Proxy server
+        -   Proxy server that is used for providing anonymous access to web content
+-   NAT (Network Address Translation)
+    -   Allows hosts with a private IP address to utilize a public IP address to access the internet or other networks with the same private IP scheme
+    -   SNAT
+        -   Debated meaning
+            -   Static NAT (Cisco)
+            -   Secure NAT
+            -   Stateful NAT
+            -   Source NAT
+        -   2 or more routers working in conjunction to perform NAT
+        -   Creates a hard wired mapping from a private IP to a registered public IP
+    -   DNAT
+        -   Dynamic NAT
+        -   Pulls from a pool of IP addresses instead of mapping to one specific IP address
+        -   Mapping is done dynamically
+        -   Each host IP still needs a 1-to-1 mapping with a registered public IP
+    -   PAT
+        -   Port Address Translation
+        -   Also called "overloading"
+        -   Maps an internal IP address to a routable external IP address and a free port number
+            -   By utilizing a port number, only one public IP address is needed instead of one per host
+-   Port forwarding
+    -   Creates a permanent NAT entry that maps a protocol port on a gateway to an IP address and port on a private LAN
+    -   This allows for hosts that reside on a private LAN to be accessed from the internet
+        -   Internet to SSH
+        -   Internet to FTP
+        -   Internet to Web services
