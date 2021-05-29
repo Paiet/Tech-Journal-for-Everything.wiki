@@ -302,3 +302,33 @@ Working with Loops Subtitle: Introduction to JavaScript
     -   While loops are for until something happens
     -   There are ways to make a for loop and while accomplish the same process.
     -   Careful: Loop indices are not block scoped (they stay around after the loop is finished)
+
+Working with Functions Subtitle: Introduction to JavaScript
+-----------------------------------------------------------
+
+-   Constructing functions
+    -   careful of the syntax versus runtime errors
+    -   syntax is caught very quickly however; runtime is sometimes a ticking time bomb
+-   What is a function?
+-   Why do we use functions?
+-   Scope:
+    -   What is function scope?
+    -   Why do we care?
+-   Functions as first class citizens
+    -   Functions can be passed as arguments to other functions
+-   How can I define functions?
+    -   Function Expressions
+        -   Named
+            -   Example: Implement filter function
+                -   Remove elements
+        -   Unnamed
+            -   Example: Implement map function
+    -   Function Declaration
+        -   Hoisting
+-   Closures
+    -   What is a closure?
+        -   A function that has access to the environment (scope) where it was originally created
+        -   Has access to the state of that environment
+        -   State may not always be what you think it should be
+    -   Example: double, triple, multiplier
+    -   Example: pluck a property of an object
