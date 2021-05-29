@@ -95,3 +95,44 @@ Compare and contrast the use of networking services and applications
                 -   Used in conjunction with GRE and IPSec for VPN connections
                     -   Client/Server
                     -   Client/Client [1]:http://www.unixwiz.net/techtips/iguide-ipsec.html [2]:http://csrc.nist.gov/publications/nistpubs/800-113/SP800-113.pdf
+
+Compare and contrast the use of networking services and applications Pt2
+------------------------------------------------------------------------
+
+-   TACACS/RADIUS
+    -   TACACS (Terminal Access Controller Access-Control System)
+        -   Used to communicate with an authentication server
+            -   Provides Authentication, Authorization, and Accounting(AAA) management services
+        -   Developed in 1984 for UNIX systems
+        -   Default TCP port 49
+        -   Evolved into XTACACS (Cisco proprietary) and then TACACS+
+            -   TACACS+
+                -   Process-wide encryption
+                    -   Username
+                    -   Password
+                    -   Authorization
+                    -   Accounting info
+    -   RADIUS
+        -   Remote Authentication Dial In User Service
+        -   Used to process authentication, authorization, and accounting requests
+        -   Supports password encryption
+            -   MD5 hashing
+        -   Supported by dialup RAS, VPN, access points (AP), etc.
+            -   The access servers forward all AAA services to the RADIUS server
+        -   Utilizes UDP port 1812
+-   RAS
+    -   Remote Access Server
+    -   Dial-in server for remote hosts connecting with an analog modem via a telephone connection
+-   Web services
+    -   Applications that are accessed via a web browser through a secure web based connection
+    -   Browsers might need to support 3rd party plug-ins for certain functionality
+-   Unified voice services
+    -   The blending of traditional PBX phone services and IP networking
+    -   Uses VoIP phones
+        -   Hardware based
+            -   Phone set with network interface and built-in control
+        -   Software based
+            -   Runs as a software suite on the user's PC
+            -   Utilizes the PC's network connection and a headset with a microphone
+-   Network controllers
+    -   Used in digital cable networks to enable video-on-demand, catalog shopping, web browsing, and email through cable set-tops
