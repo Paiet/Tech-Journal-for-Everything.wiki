@@ -114,3 +114,67 @@ Securing Data with GPG
     -   `gpg <filename>`
     -   Enter private key's passkey
     -   Output is unencrypted `<filename>`
+
+Securing Data with SSH
+----------------------
+
+-   OpenSSH client configuration and usage
+    -   `ssh <username>@<hostname>`
+    -   `ssh -l <username> <hostname>`
+    -   Configuration file is `/etc/ssh/ssh_config`
+    -   Options
+        -   `-1` v1 Only
+        -   `-2` v2 Only
+        -   `-4` IPv4 Only
+        -   `-6` IPv6 Only
+        -   `-b <address>` Specify the source address
+        -   `-F <file>` Overrides system wide configuration
+        -   `who` command will show a psuedo tunnel (pts#)
+        -   Must accept public key on first connection
+-   OpenSSH server host keys
+    -   Cached in `~/.ssh/known_hosts` for individual users
+    -   Cached in `/etc/ssh/ssh_known_hosts` for the entire system
+    -   If you receive a key before hand you can pre-load it
+        -   `ssh-keyscan <host>`
+        -   `ssh-keyscan 192.168.0.100 >> ~/.ssh/known_hosts`
+    -   Can require key to pre-exist in `/etc/ssh/ssh_config` using the StrictHostKeyChecking option
+    -   Server keys are stored in `/etc/ssh`
+-   Generating new keys
+    1.  Delete the 6 key files (`rm -f /etc/ssh/*key*`)
+    2.  `ssh-keygen -t rsa1 -f /etc/ssh/ssh_host_key`
+    3.  `ssh-keygen -t rsa -f /etc/ssh/ssh_host_rsa_key`
+    4.  `ssh-keygen -t dsa -f /etc/ssh/ssh_host_dsa_key`
+
+Example
+
+```
+| File 					| Description 			|
+|-----------------------|-----------------------|
+|ssh_host_key 			|SSHv1 Private Key 		|
+|ssh_host_key.pub 		|SSHv1 Public Key 		|
+|ssh_host_rsa_key 		|SSHv2 RSA Private Key 	|
+|ssh_host_rsa_key.pub 	|SSHv2 RSA Public Key 	|
+|ssh_host_dsa_key 		|SSHv2 DSA Private Key 	|
+|ssh_host_dsa_key.pub 	|SSHv2 DSA Public Key 	|
+
+```
+
+-   SSH port tunnels
+    -   Send any port's traffic over an SSH tunnel
+    -   Useful for encrypting any traffic regardless of protocol
+    -   Telnet example setup
+        1.  `yum install telnet-server`
+        2.  `vi /etc/xinetd.d/telnet disable=no`
+        3.  `service xinetd start`
+        4.  `chkconfig telnet on`
+        5.  `chkconfig xinetd on`
+        6.  `vi /etc/sysconfig/iptables`
+            -   `-A INPUT -m state --state NEW -m tcp -p tcp --dpport 23 -j ACCEPT`
+        7.  `service iptables restart`
+    -   Telnet example lab
+        1.  Establish the SSH tunnel
+            -   `ssh -f <username>@<hostname> -L <localport>:<hostname>:<remoteport> -N`
+            -   The -N means do not execute any commands on the remote system
+            -   `ssh -f dpezet@172.16.116.129 -L 65023:172.16.116.129:23 -N`
+        2.  Telnet through the tunnel
+            -   `telnet 127.0.0.1 65023`
