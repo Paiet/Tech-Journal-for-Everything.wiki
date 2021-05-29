@@ -1,0 +1,245 @@
+### JavaScript - History
+
+-   What is JavaScript?
+    -   Describe the origins as well as provide impetus for its use and necessity.
+    -   Created by: Brenda Eich of Netscape (Mozilla).
+    -   Originally called Mocha, then LiveScript, then leveraging the popularity of Java --> JavaScript.
+    -   Standardized as part of ECMA
+        -   ECMA: European Computer Manufacturers Association
+        -   Standardization of C#, parts of CD-ROM, C++, in addition to JavaScript
+    -   [[A little additional information about the transformation]]
+-   How are we going to learn JavaScript?
+    -   We are going to start by learning in the environment that JavaScript was originally designed for... the browser.
+    -   What browser? Google Chrome
+    -   Why Google Chrome? Chrome has a very good implementation of JavaScript within it, not to say that others such as Firefox, Opera, Edge do not, but Chrome has some additional tools that are a more convenient for our purpose.
+        -   Show the console
+        -   Discuss some of the Developer Tools found in Chrome that can make life easier
+    -   We are also going to need a "doorway" into the browser which is an html file.
+        -   I have created a template project for us to organize our code:
+        -   Template URL: [[need url]]
+            -   Need to add some instructions to the html page so people are reminded of what to do with the page.
+    -   *Why are we using those names in the project?*
+    -   Review the structure of the file.
+    -   [[MORE]]
+-   What is JavaScript?:
+    -   Dynamic
+    -   Interpreted
+    -   Scripting Language
+
+Values and Operators:
+=====================
+
+* * * * *
+
+* * * * *
+
+### Schedule:
+
+-   Discuss Learning Stance
+    -   Examples of Learning
+    -   New Experiences
+    -   Perseverance
+-   Comments
+    -   Multiline Comments
+    -   Single Line Comments
+-   Values
+    -   What are values?
+    -   What are expressions?
+    -   What are statements?
+-   Binary Operators:
+    -   +, -, /, *, %
+-   Unary Operators:
+    -   +, -
+-   Comparison Operators:
+    -   ==, ===, !==, !=, <, >, <=, >=
+    -   Data types that these work on --> COMPARABLES
+-   Logical Operators:
+    -   &&, ||
+-   Math Operations (builtin)
+-   Final Thoughts:
+    -   "As you can see, we can manipulate the data or information a multitude of ways. However, as you can see there are surprising results sometimes. This is a result of how the language is representing this information. We have numbers as we see, but we have interacted with other types of data. We will soon there is a great deal think about data."
+
+Types of Data Subtitle: Introduction to JavaScript
+--------------------------------------------------
+
+-   Fundamental Data Types:
+    -   string
+    -   number
+    -   boolean
+    -   null
+    -   undefined
+    -   object
+-   How can I tell what type of data I am working with?
+    -   Illustration of the `typeof` operator.
+    -   We will continue to see these new operators crop up from time to time.
+    -   Careful: `typeof` sometimes provides odd values
+-   Data Conversion:
+    -   Explicit Type Conversion
+        -   number to string
+            -   +(unary), Number, parseInt/parseFloat(???)
+        -   string to number
+            -   toFixed, String
+    -   Implicit Type Conversion
+        -   ==/===
+        -   != vs. !==
+        -   string concatenation
+        -   number vs boolean
+            -   1 == true
+            -   0 == false
+        -   string vs boolean
+            -   '' == false
+            -   'anything in here' == true
+        -   objects vs
+-   Truthy vs Falsy values
+    -   Things can have what are called fuzzy truth/false values.
+    -   {} is always true
+    -   Falsy values:
+        -   0
+        -   ''
+        -   null
+        -   undefined
+        -   false
+        -   NaN
+            -   Careful with NaN
+            -   To test if something is a NaN then use the isNaN function
+            -   typeof NaN
+    -   Truthy values:
+        -   Not Falsy
+-   Builtins
+    -   String
+        -   Used for conversion
+    -   Function
+    -   Number
+    -   Array
+    -   Object
+    -   Error
+    -   RegExp
+    -   Date
+-   Final Thoughts:
+
+Working with Strings Subtitle: Introduction to JavaScript
+---------------------------------------------------------
+
+-   What is a string?
+
+    -   A collection of characters
+    -   Arranged in a sequence thus order matters
+    -   Zero based index
+    -   Quotes and escape characters
+-   Impetus for using strings
+
+    -   Text is a useful means of transferring and relating data
+    -   Word documents are text
+    -   Web Page are just specially formatted text documents
+        -   Oversimplifying
+-   How can I use a string?
+
+    -   Creation of strings
+        -   String Literals
+            -   We have used these several times in other videos
+            -   This is the go to for most of the creation of strings
+        -   String builtin function
+            -   Useful for type conversion of other types into strings
+            -   Careful of the results
+                -   String({}) => '[object Object]'
+-   String properties:
+
+    -   `length`
+        -   nice to know the number of characters in a string
+        -   positional index is fixed at the upper limit of `length`
+-   String methods:
+
+    -   NOTE: Strings are immutable. Methods do not change the original string. Instead, a new copy of the string is returned.
+    -   accessing individual characters
+        -   charAt()
+        -   [] notation
+    -   accessing sequence of characters
+        -   substr(start, [length])
+            -   from start position to the end or length, whichever is shorter
+        -   substring(start, end)
+            -   from the start index to end index
+    -   finding characters/sequence of characters
+        -   indexOf
+        -   includes
+        -   endsWith
+        -   startsWith
+    -   obtaining a changed version
+        -   split
+        -   slice
+        -   toLowerCase
+        -   toUpperCase
+        -   trim
+-   Operator:
+
+    -   Concatenation (+)
+        -   attempts type coercion for other types
+        -   not very helpful sometimes
+    -   You will be tempted to try others
+        -   -, /, *
+    -   '' == false
+    -   '' === false
+    -   '' != true
+-   Final Thoughts:
+
+    > Strings are a great way to relate and inspect data. However, strings are just the beginning to our data interactions. We have learned creation and basic manipulation of strings using methods from the string object.
+
+Working with Arrays Subtitle: Introduction to JavaScript
+--------------------------------------------------------
+
+-   What is an array?
+-   How do I make an array?
+    -   Consider trying to ensure that everything is the same 'type'
+-   How do I access parts of an array?
+-   Can I alter an array after I make it?
+-   Array Properties:
+    -   length
+        -   The number of 'things' inside of the array.
+-   Array Methods:
+    -   Mutating the Array:
+        -   push
+        -   pop
+        -   splice(where, howManyToRemove, replacement...)
+        -   concat
+            -   adds to the end of the array
+    -   Getting something new out of the array:
+        -   join([separator])
+        -   slice(start, [end])
+        -   map(current, index, array)
+        -   filter(current, index, array)
+        -   forEach(current, index, array)
+-   Final Thoughts:
+
+    > Arrays are greatly useful. When you need to keep a group of similar items together and operate on those values as a groups. Then arrays is where it is at!
+
+Working with Objects Subtitle: Introduction to JavaScript
+---------------------------------------------------------
+
+-   What is an object?
+    -   A grouping of properties and behaviors that represent some concrete 'thing'.
+
+    -   Conceptual Example: Car
+
+        -   Car
+
+            -   Properties:
+                -   number of wheels
+                -   color
+                -   horsepower
+                -   fuelLevel
+                -   speed
+            -   Methods:
+                -   accelerate
+                -   stop
+                -   move
+                -   toString
+        -   What are methods?
+
+-   How can I create an object? (A couple of common ones)
+    -   Literal
+    -   with the `new` keyword
+        -   Constructor Function
+    -   There are others such as Object.create() and the default object Constructor
+-   What is the use of an object?
+-   JavaScript: An Object Oriented Programming Language
+-   Sample: Object Literal Representing Person
+-   Sample: Person as a constructor function
