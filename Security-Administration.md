@@ -43,3 +43,27 @@
         -   `sshd : 192.168.0.1`
         -   OR `sshd : 192.168.0.0/255.255.255.0`
         -   `ALL : ALL` Deny is checked first, then allow overrides it
+
+Security Administration
+-----------------------
+
+-   Sudo configuration and usage
+    -   sudo <command>
+        -   Executes command as root
+        -   Password cached for five minutes by default
+        -   User must be authorized to run sudo
+            -   In some distros (like Ubuntu) simply add 'sudo' group as a secondary group
+            -   In others (like RedHat) you must create your own group and add it to `/etc/sudoers`
+        -   `visudo <user/group> <machine>=<commands>`
+        -   `dpezet ALL=(ALL)`
+        -   `%techsupport localhost=/sbin/mount /mnt/cdrom, /sbin/umount /mnt/cdrom`
+-   Turn off network services not in use
+    -   Extended Internet Daemon (xinetd) `/etc/xinetd.conf` (If present) `yum install xinetd /etc/xinietd.d/*`
+-   TCP wrappers
+    -   Network access control system to filter connections Applies to anything that depends on libwrap (like xinetd)
+        -   `ldd /usr/sbin/sshd | grep wrap`
+        -   `/etc/hosts.allow`
+        -   `/etc/hosts.deny
+        -   `sshd : 192.168.0.1`
+        -   OR `sshd : 192.168.0.0/255.255.255.0`
+        -   `ALL : ALL` Deny is checked first, then allow overrides it
