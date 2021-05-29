@@ -67,12 +67,7 @@ d. Issuer Name
 
 e. Validity Period
 
-f. Subject's Name (the Distinguished Name, DN, of the owner of the public key
+f. Subject's Name (the Distinguished Name, DN, of the owner of the public key in the certificate)
 
-```
-
-in the certificate)
-
-```
 g. Subject's Public Key
 ```
