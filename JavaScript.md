@@ -332,3 +332,65 @@ Working with Functions Subtitle: Introduction to JavaScript
         -   State may not always be what you think it should be
     -   Example: double, triple, multiplier
     -   Example: pluck a property of an object
+
+Introduction to Object Oriented JavaScript Subtitle: Introduction to JavaScript
+-------------------------------------------------------------------------------
+
+-   Object Literal Example:
+    -   What are properties?
+    -   What are methods?
+    -   Car
+        -   Properties:
+            -   color
+            -   make
+            -   model
+            -   numberOfWheels
+            -   numberOfDoors
+        -   Methods:
+            -   move
+            -   stop
+            -   turnLeft
+
+-   Creation a function that makes these objects
+    -   Factory Pattern
+    -   Car class
+        -   *Emphasize that you are refactoring the to save some work*
+-   Create a constructor function for Car
+    -   Car to start with in the factory
+-   Start the discussing about copying each of the methods in the Car objects. These lead to heavier objects
+
+Working with Dates Subtitle: Introduction to JavaScript
+-------------------------------------------------------
+
+-   What's in a Date?
+    -   Defined as the number of milliseconds since Jan 1 1970 @ 00:00:00 UTC.
+    -   That is a mouthful.
+    -   However, JS Dates take some time to wrap your head around.
+-   Date Builtin
+    -   Create Dates:
+        -   new Date() vs Date()
+        -   Notice that in the console of the browser that you have a different looking output. That is because the Date() without the new operator returns a string.
+        -   The new keyword creates a new date object.
+    -   Other ways to create Date objects:
+        -   new Date('January 21, 2011 03:24:00')
+        -   new Date('YYYY-mm-ddTHH:MM:SS')
+        -   new Date(year, month, day)
+        -   new Date(year, month, day, hour, minute, second)
+            -   Careful with the two year dates
+        -   Formats are important:
+            -   Issues: "2015-3-25"(inconsistent), "2015/03/25"(inconsistent), "25-03-2015"(inconsistent)
+-   Methods(Instance):
+    -   getTime/setTime -> milliseconds since January 1, 1970
+    -   getDate/setDate -> day of the month
+    -   getDay -> get the weekday
+    -   getFullYear/setFullYear -> Get the 4 digit year
+    -   getHours/setHours -> 0 to 23
+    -   getMilliseconds/setMilliseconds -> milliseconds of the current second
+    -   getMinutes/setMinutes -> get the minutes of the current local date time
+    -   getSeconds/setSeconds -> get the seconds of the current local date time
+-   Properties:
+    -   length
+        -   this provides a length of the number of objects handled by the Date constructor
+-   However, there are methods that are not part of that Date object that has been created
+    -   What is the difference between `(new Date()).now()` and `Date.now()`?
+    -   The Date builtin object has a set of static methods for you to use. This is actually the case of the Date.length property. This are available on the object as functions instead of on the Date objects that are created.
