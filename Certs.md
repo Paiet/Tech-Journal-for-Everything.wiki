@@ -1,0 +1,35 @@
+-   Root and Sub CA Certs
+    -   Self-signed
+-   Machine Certifcate
+    -   Servers
+    -   Cliente Machines
+    -   Network Devices
+-   User Certificates
+    -   Email
+    -   Disk Encryption
+    -   Identity
+-   S/MIME
+-   Code Signing Certificates
+-   Wildcard Certificates
+    -   *.google.com
+-   Validation Certificates
+    -   DV
+    -   OV
+    -   EV
+    -   IV
+-   Certificate Format
+    -   .der
+    -   .pem
+    -   PKCS#7
+    -   PKCS#12
+
+* * * * *
+
+-   Demo - Show the RootCA and self-signed
+-   Demo - Initiate a CSR with MMC and Certificate Snap-in
+-   Demo - Local Machine/Local User Certificate Snap-ins
+-   Demo - Show available certificates, discuss properties
+-   Demo - Start installation of NotePad++ (code signing)
+-   Demo - start the Certificate Export Wizard (Formats)
+-   Demo - start without private key - show formats
+-   Demo - Show with private key formats
