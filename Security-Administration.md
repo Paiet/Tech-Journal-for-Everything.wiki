@@ -67,3 +67,50 @@ Security Administration
         -   `sshd : 192.168.0.1`
         -   OR `sshd : 192.168.0.0/255.255.255.0`
         -   `ALL : ALL` Deny is checked first, then allow overrides it
+
+Securing Data with GPG
+----------------------
+
+-   GPG Installation (Sender and Recipient)
+    -   GNU Privacy Guard is open source product similar to PGP (Pretty Good Privacy)
+    -   Usually pre-installed
+    -   `yum install gpg`
+-   GPG configuration (Recipient)
+    1.  Create private key
+        -   `gpg --gen-key`
+        -   Creates keyring files
+        -   Starts a setup wizard
+        -   Run it from console if possible
+    2.  In another TTY run high activity command to generate entropy
+        -   `md5sum /dev/sda`
+        -   `ls -laR /`
+        -   `dd if=/dev/sda of=/dev/zero`
+        -   To see available entropy
+            -   `cat /proc/sys/kernel/random/entropy_avail`
+            -   Generally around 2000
+            -   VMs could be lower
+            -   Entropy normally comes from `/dev/hwrandom` which is hardware
+            -   A TPM is the best source of entropy
+            -   VMs can substitute a psuedo-random number generator
+        -   OPTIONAL: Changing your Random Number Generator (RNG)
+            1.  `yum install rng-tools`
+            2.  `vi /etc/sysconfig/rngd`
+            3.  Insert: `EXTRAOPTIONS="-r /dev/urandom"`
+            4.  `service rngd start`
+            5.  `chkconfig rngd on`
+    3.  Exchange keys with sender
+        -   `gpg --export --output <directory> <filename>`
+        -   Send public key file to sender
+-   GPG Encryption (Sender)
+    1.  Import the recipients public key
+        -   `gpg --import <directory_containing_key>`
+        -   `gpg --list-key`
+    2.  Encrypt the file
+        -   `gpg --encrypt -r <dest_user> <filename>`
+        -   Creates `<filename>.gpg`
+    3.  Send `*.gpg` file to the recipient
+-   GPG Decryption (Recipient)
+    -   Decrypt the file
+    -   `gpg <filename>`
+    -   Enter private key's passkey
+    -   Output is unencrypted `<filename>`
