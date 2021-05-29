@@ -91,3 +91,33 @@
     -   Auto mounting is disabled
 
     -   Must test before using for forensics
+
+Kali Linux Bootable USB
+-----------------------
+
+-   Requirements
+    -   Official Kali iso
+        -   https://www.kali.org/downloads
+    -   Win32 Disk Imager (or similar)
+    -   A USB thumb drive, 4GB or larger
+-   Steps
+    -   Obtain ISO
+    -   Verify download
+        -   sha256 checksum from download site
+    -   Launch Win32DiskImager
+    -   Select iso and click Write
+-   Linux
+
+```
+fdisk -l
+dd if=kali-linux-2017.1-amd64.iso of=/dev/sdb bs=512k
+
+```
+
+-   MacOS
+
+```
+diskutil list
+diskutil unmount /dev/disk6
+sudo dd if=kali-linux-2017.1-amd64.iso of=/dev/disk6 bs=1m
+```
