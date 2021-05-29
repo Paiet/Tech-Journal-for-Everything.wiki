@@ -1,4 +1,4 @@
-# Welcome to the Tech-Journal-for-Everything's wiki!
+# Welcome to the Tech-Journal-for-Everything's Wiki!
 
 Cool Stuff:
 -----------
