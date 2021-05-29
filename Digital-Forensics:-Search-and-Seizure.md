@@ -1,0 +1,31 @@
+Search and Seizure
+------------------
+
+-   Searching and Seizing Computers without a Warrant
+    -   Fourth Amendment
+        -   https://www.law.cornell.edu/constitution/fourth_amendment
+    -   Reasonable privacy
+        -   https://www.law.cornell.edu/wex/expectation_of_privacy
+    -   Third party possession
+    -   Private Searches / Probably Cause and search warrant
+    -   Where warrants are not required
+        -   Exigent
+            -   https://www.law.cornell.edu/wex/exigent_circumstances
+        -   Plain view
+            -   https://www.law.cornell.edu/wex/plain_view_doctrine
+        -   Lawful arrest https://www.law.cornell.edu/wex/arrest_warrant
+        -   Border searches
+-   Searching and Seizing Computers with a Warrant
+    -   Successful warrants
+    -   When to seize computers and when not to
+        -   Conditions
+    -   Multiple search warrant cases
+    -   No-knock warrants
+        -   https://www.law.cornell.edu/wex/no-knock_warrant
+        -   http://definitions.uslegal.com/s/sneak-and-peek-search-warrant/
+    -   For property in custody
+    -   Time limits for search warrants
+-   The Electronic Communications Privacy Act
+    -   https://it.ojp.gov/default.aspx?area=privacy&page=1285
+-   Electronic Surveillance in Communications Networks
+-   Evidence
