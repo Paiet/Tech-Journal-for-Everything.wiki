@@ -243,3 +243,31 @@ Working with Objects Subtitle: Introduction to JavaScript
 -   JavaScript: An Object Oriented Programming Language
 -   Sample: Object Literal Representing Person
 -   Sample: Person as a constructor function
+
+Making Decisions: Ifs, Elses, and Switches Subtitle: Introduction to JavaScript
+-------------------------------------------------------------------------------
+
+-   Review of what we have covered:
+    -   Simple evaluations
+    -   The boolean type | true and false (yes and no)
+-   We are strongly limited in what we can get done without the ability to handle changes in the world.
+-   Decisions allow us to adapt
+    -   Warning computers only do what you tell them to.
+    -   We have to plan carefully to address all of the possible decisions.
+-   Constructions:
+    -   If
+        -   Day of the week print out
+            -   if 'Friday' print 'Yayyyy the weekend!'
+            -   otherwise print 'Working for the weekend!'
+    -   If with Else
+        -   What is the meaning of life?
+        -   Start with testing for 42 without an else
+        -   add an else because you do not want to always print the second string
+    -   If chained with else if
+        -   I want to add a little flair for some fun
+    -   switch
+        -   Simple switch
+        -   values fall through
+        -   make sure that you have a default case
+        -   don't forget the break
+        -   Example: Grading Scale?
