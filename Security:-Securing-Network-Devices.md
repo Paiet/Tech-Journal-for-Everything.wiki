@@ -1,0 +1,61 @@
+-   Firewalls (Diagrams):
+    -   Host Based
+        -   Windows Firewall (Windows 8.1 series)
+        -   iptables (CompTIA Linux+ series)
+    -   Network Based
+        -   Juniper ScreenOS
+        -   Cisco ASA (Cisco PIX)
+        -   [pfSense](http://www.pfsense.org/)
+    -   Web Application Firewall (WAF)
+        -   [Ironbee](https://www.ironbee.com/)
+        -   [ServerDefender VP](http://www.port80software.com/products/serverdefendervp/)
+        -   [ModSecurity](https://www.modsecurity.org/)
+        -   [Barracuda Web Application Firewall](https://techlib.barracuda.com/waf)
+-   Routers (Diagrams):
+    -   Cisco
+    -   Juniper
+    -   HP
+-   Switches (Diagrams):
+    -   Cisco
+    -   HP
+    -   Juniper
+-   Load Balancer (Diagram):
+    -   [f5 Big-IP LTM](https://f5.com/products/modules/local-traffic-manager) (Load Traffic Manager)
+    -   [Barracuda ADC](https://www.barracuda.com/products/loadbalancer)
+    -   [Kemp Technologies](http://kemptechnologies.com/en/network-load-balancer)
+    -   [Citrix NetScaler](http://www.citrix.com/products/netscaler-application-delivery-controller/overview.html)
+-   Proxies (Diagram):
+    -   makes requests for us
+-   Web Security Gateways:
+    -   Open access points to control access
+    -   Protects from infections and enforces security policy
+    -   Filters malware
+    -   URL filtering
+    -   application controls for IM and Skype
+    -   [Websense](http://www.websense.com/content/web-security-gateway-features.aspx)
+    -   [Trustwave Secure Web Gateway](https://www.trustwave.com/Products/Content-Security/Secure-Web-Gateway/)
+-   VPN Concentrators:
+    -   high performance hardware based VPN connections designed for large numbers of connections and no performance bottleneck.
+    -   IPsec VPN
+    -   SSL VPN
+-   Protocol Analyzers (demo)
+    -   [Wireshark](http://www.wireshark.org/)
+    -   [Microsoft Network Monitor 3.4](http://www.microsoft.com/en-us/download/details.aspx?id=4865)
+-   Spam Filter:
+    -   [Sophos Security](http://www.sophos.com/en-us/products/secure-email-gateway.aspx)
+    -   [Barracuda Spam Filter](https://www.barracuda.com/products/spamfirewall/features#section_1)
+-   UTM: Unified Threat Management (demo)
+    -   URL filtering
+    -   Content Inspection
+    -   Malware Inspection
+    -   [Sophos UTM](https://www.sophos.com/en-us/products/unified-threat-management.aspx)
+    -   [Dell SonicWALL](http://www.sonicwall.com/us/en/products/Unified-Threat-Management.html)
+-   [Web Application Firewall vs. Network Firewall](http://www.giac.org/paper/gsec/66/application-layer-firewalls-vs-network-layer-firewalls-choice/100459)
+
+|Web App Firewall|Network Firewall|Comparison | |----------------|----------------|-----------| |Layer 7|Layer3 & Layer4| OSI |inspects Data stream|src & dst, inspects packet | function |definitions,logging, reporting |ACLs | How they do |DoS, Backdoors, etc|IP Spoofing,Overuns,tunnelling| Weaknesses |Looks at Everything|Performance| Benefit
+
+-   Application aware devices
+    -   Firewalls
+    -   IPS [Cisco IPS 4200 Series](http://www.cisco.com/c/en/us/products/security/ios-intrusion-prevention-system-ips/index.html)
+    -   IDS
+    -   Proxies
