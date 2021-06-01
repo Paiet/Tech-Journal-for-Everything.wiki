@@ -99,19 +99,17 @@ App Security:
 
 ### Linux Shell Commands:
 
+- [Executing Commands](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Executing-Commands)
 - [Navigating the Filesystem](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Navigating-the-Filesystem)
 - [Working with Files](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Working-with-Files)
+- [File Permissions](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/File-Permissions)
+- [File Systems](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/File-Systems)
 
 ### Linux Shell Commands Plus:
 
 - [Managing Processes](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Managing-Processes) 
 - [Finding Files](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Finding-Files)
 - [Other Useful Commands](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Other-Useful-Commands)
-
-### Linux Shell Environment:
-
-- [File Permissions](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/File-Permissions)
-- [File Systems](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/File-Systems)
 
 ### Linux - Installing Software:
 
@@ -123,6 +121,11 @@ App Security:
 
 - [vi and vim](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/vi-and-vim)
 - [GNU nano](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/GNU-nano)
+
+### Linux - Writing Simple Shell Scripts:
+
+- [Executing Scripts](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Executing-Scripts)
+- [Programing](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Programing)
 
 ### Linux Security:
 
