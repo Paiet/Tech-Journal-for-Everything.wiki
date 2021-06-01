@@ -1,0 +1,19 @@
+-   1.1 Common Security Principles
+    -   1.1.a Describe confidentiality, integrity, availability (CIA)
+        -   Confidentiality: protects data and keeps data private
+        -   Integrity: protects data and keeps data from unauthorized manipulation
+        -   Availability: Make the data available to authorized users.
+        -   3 Principles that every security implementation must achieve. e.g. Firewall, Encryption, Hardened Server
+    -   1.1.b Describe SIEM technology
+        -   Products that makes collecting, correlatiing and acting on event logs and security related information easier.
+        -   Used to provide enterprises with real time reporting
+        -   Used to provide long term analysis of security events.
+        -   Primary evolved from 2 products
+            -   (SIM) Security Information Management
+            -   (SEM) Security Event Management
+            -   two separtate products incorporated in SIEM. Features included:
+                -   Log collections: event records from many sources to provide forensic tools and compliance reporting requirements.
+                -   Normalization: links log messages from diverse systems into a single data model. Even when original format of data sources are different, normalization enables analyzing related events.
+                -   Correlation: links logs from many disparate systems and applications. Helps to speed up detection and reaction to security threats.
+                -   Aggregation: reduces volume of event data by sending summary of the data.
+                -   Reporting: presents correlated and aggregated data in real-time monitoring and long-term summaries.
