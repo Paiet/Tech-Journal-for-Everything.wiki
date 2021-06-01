@@ -131,6 +131,10 @@ App Security:
 
 - [Linux Security Techniques](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Linux-Security-Techniques)
 
+### Installing Configuring OpenVPN in Linux
+
+- [Installing Configuring OpenVPN in Linux](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Installing---Configuring-OpenVPN-in-Linux)
+
 PowerShell: Syntax
 ------------------
 
