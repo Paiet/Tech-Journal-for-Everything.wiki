@@ -74,6 +74,7 @@ Security Stuff:
 - [Social Engineering Attacks](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Social-Engineering-Attacks)
 - [Types of Malware.](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Types-of-Malware.)
 - [Types of Wireless Attacks](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Types-of-Wireless-Attacks)
+- [Types of Attacks](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Types-of-Attacks)
 
 - App Security:  
   - [App Security Controls](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-App-Security-Controls)
@@ -81,12 +82,12 @@ Security Stuff:
   - [Secure Staging Deployment](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Secure-Staging-Deployment)
 
 - [Secure Protocols](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Secure-Protocols)
-- 
-- 
-- 
-- 
-- 
-- 
+- [Secure System Design](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Secure-System-Design)
+- [Security Implications of Embedded System](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Security-Implications-of-Embedded-System)
+- [Software based Security Posture Assessment](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Software-based-Security-Posture-Assessment)
+- [Threat Vector Types and Attributes](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Threat-Vector-Types-and-Attributes)
+- [Using Resiliency and Automation to Reduce Risk](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Using-Resiliency-and-Automation-to-Reduce-Risk)
+- [Vulnerability Scanning](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Vulnerability-Scanning-Concepts)
 
 Linux Security:
 ---------------
