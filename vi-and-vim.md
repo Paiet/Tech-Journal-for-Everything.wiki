@@ -1,0 +1,35 @@
+-   vi
+    -   VIsual Editor
+    -   Developed for Unix
+-   vim
+    -   Vi Improved
+    -   Significantly larger feature set
+    -   Most distros link `/bin/vi` to `/bin/vim`
+-   Opening a file
+    -   `vi <filename>`
+-   Command Mode
+    -   `:`
+-   Insert Mode
+    -   `i`
+        -   Insert at current location
+    -   `I`
+        -   Insert at beginning of line
+    -   `o`
+        -   New line after line
+    -   `a`
+        -   Append to end of word
+    -   `A`
+        -   Append to end of line
+-   Closing a file
+    -   `:w`
+        -   Save file
+        -   `:w <filename>` to "Save As"
+    -   `:wq` or `:x`
+        -   Save and exit
+    -   `:q!`
+        -   Exit without saving
+-   Deleting text
+    -   `dw`
+        -   delete word
+    -   `:d` or `dd`
+        -   delete line
