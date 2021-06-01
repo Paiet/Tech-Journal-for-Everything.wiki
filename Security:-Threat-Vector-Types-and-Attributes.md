@@ -23,7 +23,7 @@
         -   Ransomware publishers, black market data thieves selling medical records
     -   Nation states/APT
         -   They may be directly sponsered by government
-        -   These threat actors have access to complex systems with financial support of a government unlike smaller goups
+        -   These threat actors have access to complex systems with financial support of a government unlike smaller groups
         -   APT - These attacks can remain undetected for a long time
         -   APT - High value targets - Major banks, insurance companies, national defense systems
     -   Insiders
@@ -31,12 +31,12 @@
         -   How much does a company invest in preventing the attack from with in the company
             -   Can lead to:
                 -   Fraud
-                -   Sabotoge of systems or data
+                -   Sabotage of systems or data
                 -   Theft of Data
                 -   Destruction of Data
                 -   Encryption of data
-                -   Complete Data Loos
-                -   Unauthorized access to or discloser of data
+                -   Complete Data Loss
+                -   Unauthorized access to or disclosure of data
     -   Competitors
 -   Attributes of actors
     -   Internal/external
@@ -52,9 +52,9 @@
         -   Hacktivist
         -   Insiders
 -   Use of open-source intelligence (OSINT)
-    -   Overt or undesguised
+    -   Overt or undisguised
     -   Examples
-        -   Today the media is a HUGH source of open-source intelligence
+        -   Today the media is a HIGH source of open-source intelligence
         -   Governments Reports, press conference
         -   Social Media
         -   Academic publications
