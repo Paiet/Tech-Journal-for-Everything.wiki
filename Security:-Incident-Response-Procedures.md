@@ -11,7 +11,7 @@
             -   Determining *roles and responsibility*
             -   *Cyber-incident response team*
             -   Contact information
-            -   Esculation procedures
+            -   Escalation procedures
             -   Team Sizing
             -   Policy Enforcement
             -   On-premise/ Off premise (third-party, cloud provider)
@@ -27,11 +27,11 @@
         -   Determine - Has an incident happens or is an incident still ongoing?
         -   Identify - Categorize the incident
             -   High Impact, Medium Impact, Low Impact
-        -   Allocate - Helps to enusre resources are allocated appropriately and that the right team or teams are deployed
+        -   Allocate - Helps to ensure resources are allocated appropriately and that the right team or teams are deployed
     -   Containment
         -   Quickly containing the incident event can drastically reduce the cost to the company
         -   Is isolation of a system needed, firewalls, VLANs, closing a switch port
-        -   Implement esculation procedures where necessary
+        -   Implement escalation procedures were necessary
         -   Is a forensics investigation going to be needed?
     -   Eradication
         -   Requires and understanding of the attack vector
