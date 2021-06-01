@@ -25,3 +25,15 @@
     -   `<`
         -   Redirects input
         -   `sort -r < list.txt`
+-   Copying Files
+    -   `cp file.dat new_file.dat`
+    -   `cp file.dat TempDir/`
+    -   `cp file.dat TempDir/file2.dat`
+    -   `cp -R TempDir NewDir`
+-   Moving Files
+    -   `mv document.odt important/purchases/`
+    -   `mv document.odt washer-order.odt`
+-   Deleting Files
+    -   `rm junk.txt`
+    -   `rm -r JunkDir`
+    -   `rm -rf JunkDir`
