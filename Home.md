@@ -135,6 +135,20 @@ App Security:
 
 - [Installing Configuring OpenVPN in Linux](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Installing---Configuring-OpenVPN-in-Linux)
 
+### Linux Administration Task:
+
+- [Managing User Accounts](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Managing-User-Accounts)
+- [Managing Groups](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Managing-Groups)
+- [Scheduling Tasks](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Scheduling-Tasks)
+- [Scheduling with systemd](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Scheduling-with-systemd)
+
+### Linux Networking:
+
+- [Configuring a Network Adapter](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Configuring-a-Network-Adapter)
+- [Troubleshooting Networking](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Troubleshooting-Networking)
+- [Troubleshooting Application Networking](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Troubleshooting-Application-Networking)
+- [Managing Name Resolution](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Managing-Name-Resolution)
+
 PowerShell: Syntax
 ------------------
 
