@@ -1,0 +1,35 @@
+-   Console
+    -   `Ctrl-Alt-F7`
+-   Virtual Consoles
+    -   `Ctrl-Alt-F1` -> `F6`
+-   xterm
+-   Alternative Terminals
+    -   GNOME Terminal
+    -   Terminator
+    -   Guake
+-   Configuring the terminal
+    -   Windows and Tabs
+    -   Preferences vs Profiles
+    -   Font
+    -   Size and positioning
+    -   Color scheme
+    -   Transparency
+    -   Scroll back buffer
+-   GNOME Terminal
+    -   `Ctrl+Shift+N` - New Window
+    -   `Ctrl+Shift+T` - New Tab
+-   Konsole
+    -   Default terminal in KDE
+    -   Very similar to GNOME Terminal
+    -   Bookmark Functionality
+        -   Can bookmark directories
+        -   Can return to them via the Bookmark menu
+    -   Split view functionality
+        -   `View -> Split View`
+-   Copy and Paste
+    -   With Mouse
+        -   Right-Click
+    -   With keyboard
+        -   `Ctrl+C` and `Ctrl+V`
+        -   Sometimes `Ctrl+Shift+C` and `Ctrl+Shift+V`
+        -   Some terminals copy on highlight and paste on right-click
