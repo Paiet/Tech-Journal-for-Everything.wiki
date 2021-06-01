@@ -74,7 +74,19 @@ Security Stuff:
 - [Social Engineering Attacks](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Social-Engineering-Attacks)
 - [Types of Malware.](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Types-of-Malware.)
 - [Types of Wireless Attacks](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Types-of-Wireless-Attacks)
-- [App Security Controls](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-App-Security-Controls)
+
+- App Security:  
+  - [App Security Controls](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-App-Security-Controls)
+  - [Secure Application Development and Deployment](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Secure-Application-Development-and-Deployment)
+  - [Secure Staging Deployment](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Secure-Staging-Deployment)
+
+- [Secure Protocols](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Secure-Protocols)
+- 
+- 
+- 
+- 
+- 
+- 
 
 Linux Security:
 ---------------
