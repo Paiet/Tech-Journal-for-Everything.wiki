@@ -92,6 +92,11 @@ App Security:
 
 # Linux
 
+### Linux - Starting CLI:
+
+- [Terminals and Shells](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Terminals-and-Shells)
+- [Getting Help](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Linux:-Getting-Help)
+
 ### Linux Shell Commands:
 
 - [Navigating the Filesystem](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Navigating-the-Filesystem)
