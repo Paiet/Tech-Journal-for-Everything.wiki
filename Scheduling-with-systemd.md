@@ -17,8 +17,8 @@ Wants=backup.timer
 
 [Service]
 Type=oneshot
-WorkingDirectory=/home/dpezet/
-ExecStart=/home/dpezet/backup.sh
+WorkingDirectory=/home/nicholas/
+ExecStart=/home/nicholas/backup.sh
 
 [Install]
 WantedBy=multi-user.target
@@ -48,4 +48,4 @@ WantedBy=timers.target
         -   `journalctl -u backup.service`
     -   Check your syntax
     -   Check your service
-        -   `systemd-run /home/dpezet/backup.sh`
+        -   `systemd-run /home/nicholas/backup.sh`
