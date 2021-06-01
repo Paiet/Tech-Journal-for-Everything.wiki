@@ -1,0 +1,68 @@
+-   Basic execution
+    -   `date`
+    -   `pwd`
+    -   `hostname`
+    -   `ls`
+-   Command options
+    -   `ls -l`
+    -   `ls -l -a`
+    -   `ls -la`
+    -   `ls --all`
+    -   `cat /etc/passwd`
+    -   `ls --hide=Desktop`
+    -   `tar -cvf backup.tar /home/dpezet`
+-   Learning more about you
+    -   `id`
+    -   `who -uH`
+-   Finding a command
+    -   `echo $PATH`
+    -   Shell search order
+        1.  Aliases
+            -   Type `alias` to list
+        2.  Shell reserved words
+        3.  Function
+        4.  Built-in command
+            -   `cd`, `exit`, `type`, etc
+            -   `type exit`
+        5.  Filesystem command
+            -   `which ls`
+            -   `type ls`
+    -   Command may not be in the path
+        -   `locate chage`
+        -   `chage` sets a password expiration
+-   Shell history
+    -   `~/.bash_history`
+    -   Arrow keys
+    -   `Ctrl-P` and `Ctrl-N`
+    -   `history`
+    -   `!521`
+    -   `!man`
+    -   `!?<string>?`
+    -   `!!`
+    -   `!! <additional args>`
+    -   `fc 521 523`
+        -   Edits a range of commands in the default editor
+        -   Commands are executed on exit
+-   Tab autocomplete
+-   Piping commands
+    -   `cat /etc/passwd`
+    -   `cat /etc/passwd | sort`
+    -   `cat /etc/passwd | sort | less`
+        -   or `!! | less`
+-   Sequential commands
+    -   `mkdir test ; cd ./test ; touch file.txt ; ls -la ; pwd`
+-   Expanding commands
+    -   One at a time
+        -   `which dash`
+        -   `chsh -s /bin/dash`
+    -   All at once
+        -   `chsh -s $(which dash)`
+    -   Can do arithmetic
+        -   `echo "I am $[2015 - 1957] years old."`
+        -   `echo "There are $(ls | wc -w) files in this directory."`
+            -   `wc` is word count
+            -   The math is done outside of the shell
+-   Shell Variables
+    -   `echo $USER`
+    -   `set`
+    -   `set | grep USER`
