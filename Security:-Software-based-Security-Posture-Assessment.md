@@ -24,7 +24,7 @@
         -   nmap
         -   nessus
         -   OpenVAS
-        -   Burp Suite(Web Application vulenabilities)
+        -   Burp Suite(Web Application vulnerabilities)
 -   Configuration compliance scanner
     -   MS Security Configuration Wizard
         -   C:\Windows\security\msscw\Policies\
@@ -49,7 +49,7 @@
 -   Honeypot
 -   Backup utilities
     -   On Premise
-        -   Baracuda
+        -   Barracuda
         -   Acronic
         -   Symantec
         -   Windows Server Backup
@@ -77,7 +77,7 @@
         -   dig from Mac terminal (*dig {hostname}*)
         -   dig from Mac for a record type (*dig @8.8.8.8 www.google.com -t*)
     -   arp
-        -   Controling/Modifying/Viewing ARP table and cache
+        -   Controlling/Modifying/Viewing ARP table and cache
     -   ipconfig/ip/ifconfig
         -   ipconfig from Windows Machine
         -   ip from CentOS
