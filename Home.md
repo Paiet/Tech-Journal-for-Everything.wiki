@@ -43,6 +43,22 @@ Networking Stuff:
 - [purpose of various network access control models](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/3.6-Explain-the-purpose-of-various-network-access-control-models)
 - [basic forensic concepts](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/3.7-Summarize-basic-forensic-concepts)
 - [implement the following network troubleshooting methodology](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/4.1-Given-a-scenario,-implement-the-following-network-troubleshooting-methodology)
+- [analyze and interpret the output of troubleshooting tools](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/4.2-Given-a-scenario,-analyze-and-interpret-the-output-of-troubleshooting-tools)
+- [troubleshoot and resolve common wireless issues](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/4.3-Given-a-scenario,-troubleshoot-and-resolve-common-wireless-issues)
+- [troubleshoot and resolve common copper cable issues](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/4.4-Given-a-scenario,-troubleshoot-and-resolve-common-copper-cable-issues)
+- [troubleshoot and resolve common fiber cable issues](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/4.5-Given-a-scenario,-troubleshoot-and-resolve-common-fiber-cable-issues)
+- [troubleshoot and resolve common network issues](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/4.6-Given-a-scenario,-troubleshoot-and-resolve-common-network-issues)
+- [troubleshoot and resolve common security issues](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/4.7-Given-a-scenario,-troubleshoot-and-resolve-common-security-issues)
+- [troubleshoot and resolve common WAN issues](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/4.8-Given-a-scenario,-troubleshoot-and-resolve-common-WAN-issues)
+- [Analyze a scenario and determine the corresponding OSI layer](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/5.1-Analyze-a-scenario-and-determine-the-corresponding-OSI-layer)
+- [Given a scenario, configure and apply the appropriate ports and protocols](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/5.10-Given-a-scenario,-configure-and-apply-the-appropriate-ports-and-protocols)
+- [Basics of network theory and concepts](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/5.2-Explain-the-basics-of-network-theory-and-concepts)
+- [Given a scenario, deploy the appropriate wireless standard](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/5.3-Given-a-scenario,-deploy-the-appropriate-wireless-standard)
+- [Given a scenario, deploy the appropriate wired connectivity standard](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/5.4-Given-a-scenario,-deploy-the-appropriate-wired-connectivity-standard)
+- [Given a scenario, implement the appropriate policies or procedures](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/5.5-Given-a-scenario,-implement-the-appropriate-policies-or-procedures)
+- [Given a scenario, install and configure equipment in the appropriate location using best practices](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/5.7-Given-a-scenario,-install-and-configure-equipment-in-the-appropriate-location-using-best-practices)
+- [Basics of change management procedures](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/5.8-Explain-the-basics-of-change-management-procedures)
+- [Ports and Protocols](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/5.9-Compare-and-contrast-the-following-ports-and-protocols)
 
 Linux Security:
 ---------------
