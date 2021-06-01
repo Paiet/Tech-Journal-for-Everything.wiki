@@ -18,6 +18,32 @@ Cool Stuff:
 - [CSIRT Roles and Communication](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/CSIRT-Roles-and-Communication)
 - [Software Development Security](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Software-Development-Security)
 
+Networking Stuff:
+-----------------
+
+- [Unified Communication Technologies](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/1.10-Identify-the-basics-elements-of-unified-communication-technologies)
+- [technologies that support cloud and virtualization](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/1.11-Compare-and-contrast-technologies-that-support-cloud-and-virtualization)
+- [implement a basic network](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/1.12-Given-a-set-of-requirements,-implement-a-basic-network)
+- [IPv4 Subnetting](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/1.3-IPv4-Subnetting)
+- [WAN technologies](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/1.4-Explain-the-characteristics-and-benefits-of-various-WAN-technologies)
+- [IP Addressing](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/1.4-IP-Addressing)
+- [How to install and properly terminate various cable types and connectors](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/1.5-Install-and-properly-terminate-various-cable-types-and-connectors-using-appropriate-tools)
+- [network infrastructure implementations](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/1.7-Differentiate-between-network-infrastructure-implementations)
+- [routing concepts and protocols](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/1.9-Explain-the-basics-of-routing-concepts-and-protocols)
+- [monitoring tools](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/2.1-Given-a-scenario,-use-appropriate-monitoring-tools)
+- [resources to support configuration management](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/2.3-Given-a-scenario,-use-appropriate-resources-to-support-configuration-management)
+- [implementing network segmentation](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/2.4-Explain-the-importance-of-implementing-network-segmentation)
+- [install and apply patches and updates](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/2.5-Given-a-scenario,-install-and-apply-patches-and-updates)
+- [configure a switch using proper features](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/2.6-Given-a-scenario,-configure-a-switch-using-proper-features)
+- [risk related concepts](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/3.1-Compare-and-contrast-risk-related-concepts)
+- [network vulnerabilities and threats](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/3.2-Compare-and-contrast-common-network-vulnerabilities-and-threats)
+- [implement network hardening techniques](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/3.3-Given-a-scenario,-implement-network-hardening-techniques)
+- [physical security controls](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/3.4-Compare-and-contrast-physical-security-controls)
+- [install and configure a basic firewall](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/3.5-Given-a-scenario,-install-and-configure-a-basic-firewall)
+- [purpose of various network access control models](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/3.6-Explain-the-purpose-of-various-network-access-control-models)
+- [basic forensic concepts](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/3.7-Summarize-basic-forensic-concepts)
+- [implement the following network troubleshooting methodology](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/4.1-Given-a-scenario,-implement-the-following-network-troubleshooting-methodology)
+
 Linux Security:
 ---------------
 
