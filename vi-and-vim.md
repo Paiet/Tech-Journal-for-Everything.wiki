@@ -33,3 +33,47 @@
         -   delete word
     -   `:d` or `dd`
         -   delete line
+
+### *vi* and *vim* pt2
+
+-   Copy and Paste
+    -   `y` (yank)
+        -   `yy` - Copy current line
+    -   `p` (put)
+        -   `p` - Paste buffer after the current line
+-   Moving without arrow keys
+    -   `h`
+        -   Move left
+    -   `l`
+        -   Move right
+    -   `k`
+        -   Move up
+    -   `j`
+        -   Move down
+-   Ranges
+    -   `:#,#<command>`
+    -   `:1,10d`
+        -   Deletes line 1-10
+    -   `:set number`
+        -   Displays line numbers
+        -   `:set number!` to disable
+        -   `vi +# filename` opens a file to a particular line
+            -   `vi +12 file.txt`
+        -   To be permanent
+            1.  `vi ~/.vimrc`
+            2.  `set number`
+-   Search
+    -   `/<string>` or `:s/<string>`
+        -   Search forward for text
+        -   `?` for backward
+        -   `n` for next
+        -   `N` for previous
+    -   `vi +/<text> filename.txt`
+        -   Opens a file to the first occurrence of a term
+-   Search and Replace
+    -   `:s/<findtext>/<replacetext>`
+        -   Replaces text on one line
+    -   `:%s/<findtext>/<replacetext>`
+        -   Replaces text throughout the file
+    -   `:#,#s/<findtext>/<replacetext>`
+        -   Replaces text within a range
