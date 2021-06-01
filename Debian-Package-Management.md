@@ -1,5 +1,3 @@
-### Debian Package Management
-
 -   Using Debian Packages
     -   Originates with the Debian distro
     -   Adopted to other Linux distros (Ubuntu, Mint, Xandros)
