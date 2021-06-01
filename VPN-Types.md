@@ -1,0 +1,45 @@
+-   Site-to-Site
+    -   IPSec
+        -   Open standard for building a secure tunnel
+        -   Multiple modes
+            -   Transport Mode
+            -   Tunnel Mode
+        -   Excellent for interoperability
+        -   IOS and ASA
+    -   [Dynamic Multipoint VPN](https://www.cisco.com/c/en/us/products/security/dynamic-multipoint-vpn-dmvpn/index.html)
+        -   DMVPN
+        -   Point to multipoint
+        -   One configuration on the hub
+        -   Designed for branch connecting to home office
+        -   Spoke-to-spoke is possible, but not by default
+        -   IOS Only
+    -   [Group Encrypted Transport VPN](https://www.cisco.com/c/en/us/products/security/group-encrypted-transport-vpn/index.html)
+        -   GETVPN
+        -   Used on private (non-WAN) networks
+        -   Shared security association
+        -   Traffic is encapsulated, but not tunneled
+            -   Relies on an existing VPN
+            -   Usually MPLS
+        -   Always up (fast connect)
+        -   IOS Only
+-   Remote Access
+    -   [Secure Socket Layer VPN](https://www.cisco.com/c/en/us/products/security/ios-sslvpn/index.html)
+        -   SSLVPN
+        -   Connection managed by a web page
+        -   May serve as a proxy
+        -   Client independent
+        -   IOS and ASA
+    -   [AnyConnect](https://www.cisco.com/c/en/us/products/security/anyconnect-secure-mobility-client/index.html)
+        -   Client installed on machine
+        -   Full tunnel or split tunnel
+        -   Managed with central policies
+        -   IOS and ASA
+-   Hybrid
+    -   [FlexVPN](https://www.cisco.com/c/en/us/products/collateral/routers/asr-1000-series-aggregation-services-routers/data_sheet_c78-704277.html)
+        -   Provides site-to-site and remote access
+        -   Typically used as a replacement to DMVPN
+            -   IKEv2 by default
+            -   Better interface management
+            -   Better spoke-to-spoke handling
+        -   RA clients connect with AnyConnect
+        -   IOS and ASAf
