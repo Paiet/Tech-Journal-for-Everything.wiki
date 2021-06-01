@@ -1,0 +1,27 @@
+-   Viewing File Contents
+    -   `cat`
+    -   `more`
+    -   `less`
+    -   `tail`
+    -   `head`
+-   Creating Files
+    -   `touch`
+-   Expansion
+    -   Useful for working with multiple files
+    -   `touch memo{1,2,3,4,5}`
+    -   `touch {John,Bill,Sally}-{Breakfast,Lunch,Dinner}`
+    -   Ranges can be used
+        -   `touch memo{6..9}`
+-   Redirection
+    -   `>`
+        -   Redirects standard output (stdout)
+        -   `ls -lh | sort > list.txt`
+    -   `2>`
+        -   Redirects standard error (stderr)
+    -   `&>`
+        -   Redirects stdout and stderr
+    -   `>>`
+        -   Appends output
+    -   `<`
+        -   Redirects input
+        -   `sort -r < list.txt`
