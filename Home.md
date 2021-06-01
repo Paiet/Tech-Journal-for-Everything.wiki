@@ -17,6 +17,7 @@ Cool Stuff:
 - [Security Tools and Technologies](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security-Tools-and-Technologies)
 - [CSIRT Roles and Communication](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/CSIRT-Roles-and-Communication)
 - [Software Development Security](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Software-Development-Security)
+- [VPN Types](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/VPN-Types)
 
 Networking Stuff:
 -----------------
