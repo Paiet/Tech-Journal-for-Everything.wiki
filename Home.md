@@ -90,8 +90,36 @@ App Security:
 - [Using Resiliency and Automation to Reduce Risk](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Using-Resiliency-and-Automation-to-Reduce-Risk)
 - [Vulnerability Scanning](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Vulnerability-Scanning-Concepts)
 
-Linux Security:
----------------
+# Linux
+
+### Linux Shell Commands:
+
+- [Navigating the Filesystem](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Navigating-the-Filesystem)
+- [Working with Files](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Working-with-Files)
+
+### Linux Shell Commands Plus:
+
+- [Managing Processes](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Managing-Processes) 
+- [Finding Files](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Finding-Files)
+- [Other Useful Commands](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Other-Useful-Commands)
+
+### Linux Shell Environment:
+
+- [File Permissions](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/File-Permissions)
+- [File Systems](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/File-Systems)
+
+### Linux - Installing Software:
+
+- [Debian Package Management](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Debian-Package-Management)
+- [Redhat Package Management](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Redhat-Package-Management)
+- [Installing from Source](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Installing-from-Source)
+
+### Linux - Editing Files:
+
+- [vi and vim](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/vi-and-vim)
+- [GNU nano](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/GNU-nano)
+
+### Linux Security:
 
 - [Linux Security Techniques](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Linux-Security-Techniques)
 
