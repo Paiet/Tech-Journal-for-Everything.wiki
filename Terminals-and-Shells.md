@@ -33,3 +33,30 @@
         -   `Ctrl+C` and `Ctrl+V`
         -   Sometimes `Ctrl+Shift+C` and `Ctrl+Shift+V`
         -   Some terminals copy on highlight and paste on right-click
+
+#### Shells
+
+-   Bash
+    -   *Bourne-again shell*
+    -   Default for most distros
+    -   Determine default shell for a user
+        -   `whoami`
+        -   `grep <username> /etc/passwd`
+-   Other Shells (`chsh -l` to see a list)
+    -   sh
+    -   csh
+        -   *C Shell*
+        -   Default for many BSD systems
+    -   ksh
+        -   *Korn Shell*
+        -   Default for most UNIX systems
+    -   tcsh
+        -   *TENEX C Shell*
+    -   dash
+        -   *Debian Almquist shell*
+        -   Default in Debian
+        -   POSIX compliant, but slim
+-   Changing the default shell for a user
+    -   `which dash`
+    -   `chsh -s /bin/dash`
+    -   Logout and log back in
