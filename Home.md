@@ -76,7 +76,8 @@ Security Stuff:
 - [Types of Wireless Attacks](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Types-of-Wireless-Attacks)
 - [Types of Attacks](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Types-of-Attacks)
 
-- App Security:  
+App Security:
+-------------  
   - [App Security Controls](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-App-Security-Controls)
   - [Secure Application Development and Deployment](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Secure-Application-Development-and-Deployment)
   - [Secure Staging Deployment](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Secure-Staging-Deployment)
