@@ -66,3 +66,41 @@
     -   `echo $USER`
     -   `set`
     -   `set | grep USER`
+-   Defining the PATH
+    -   Update in `~/.bashrc`
+    -   `PATH=$PATH:/getstuff/bin ; export PATH`
+-   Aliases
+    -   `alias p='pwd ; ls --CF'`
+    -   `unalias p`
+-   Configuring the bash shell
+    -   Config files
+        -   `/etc/profile`
+            -   Sets up environment for all users
+            -   Run when you log in
+        -   `/etc/bashrc`
+            -   Sets up environment for bash
+            -   Runs each time bash launches
+            -   Can be overridden in `~/.bashrc`
+        -   `~/.bash_profile`
+            -   Sets up environment for a single user
+-   Prompt
+    -   `$` and `#`
+    -   Regular users see `$`
+    -   Root users see `#`
+    -   The prompt is defined in the `$PS1` variable
+    -   Define in `~/.bashrc` to make changes permanent
+    -   `export PS1="[\t \w]\$ "`
+    -   Variables
+        -   `\!` Command history number
+        -   `\#` Command number
+        -   `\$` User promt
+        -   `\w` Full path
+        -   `\W` Current working directory
+        -   `\[` & `\]` Non-printing characters
+        -   `\\` Backslash
+        -   `\d` Date
+        -   `\h` Hostname
+        -   `\n` Newline
+        -   `\s` Shell name
+        -   `\t` Time
+        -   `\u` Username
