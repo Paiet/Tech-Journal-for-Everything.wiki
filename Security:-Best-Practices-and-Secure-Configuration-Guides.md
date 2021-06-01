@@ -4,11 +4,11 @@
             -   Security requirements for applications and financial data processing systems
             -   Access managements, general IT controls...etc
         -   Payment Card Industry-Data Security Standard
-            -   Protects the security of creditcard holders
+            -   Protects the security of credit card holders
             -   Made up of multiple levels
             -   Standards enforced are based on the PCI-DSS level
         -   Health Insurance Portability and Accountability Act
-            -   Safe guards medical information
+            -   Safeguards medical information
             -   Protects personal health information or PHI
         -   COBIT
             -   Control Objectives for Information and Related Technology
