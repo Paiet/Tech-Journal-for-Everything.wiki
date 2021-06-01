@@ -60,6 +60,29 @@ Networking Stuff:
 - [Basics of change management procedures](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/5.8-Explain-the-basics-of-change-management-procedures)
 - [Ports and Protocols](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/5.9-Compare-and-contrast-the-following-ports-and-protocols)
 
+Security Stuff:
+---------------
+- 
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+
 Linux Security:
 ---------------
 
