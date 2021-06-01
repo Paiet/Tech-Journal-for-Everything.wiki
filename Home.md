@@ -62,26 +62,18 @@ Networking Stuff:
 
 Security Stuff:
 ---------------
-- 
--
--
--
--
--
--
--
--
--
--
--
--
--
--
--
--
--
--
--
+
+- [Components used to create a secure network design](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Components-used-to-create-a-secure-network-design)
+- [Mitigation and Deterrents](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Mitigation-and-Deterrents)
+- [Network Administration Principles](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Network-Administration-Principles)
+- [Physical Security & Awareness](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Physical-Security-&-Awareness)
+- [Security Risk ](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Risk)
+- [Risk Management & Incident Response](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Risk-Management-&-Incident-Response)
+- [Securing Network Devices](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Securing-Network-Devices)
+- [Social Engineering Attacks](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Social-Engineering-Attacks)
+- [Types of Malware.](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Types-of-Malware.)
+- [Types of Wireless Attacks](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-Types-of-Wireless-Attacks)
+- [App Security Controls](https://github.com/Paiet/Tech-Journal-for-Everything/wiki/Security:-App-Security-Controls)
 
 Linux Security:
 ---------------
