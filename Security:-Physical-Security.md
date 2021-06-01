@@ -1,7 +1,7 @@
 -   Lighting
     -   Illumination of important areas such as entry-control points
     -   Perimeters of buildings and fences
-    -   Not a psychological deterent
+    -   Not a psychological deterrent
     -   Relatively inexpensive to maintain
     -   Assist guards and camera-based systems
     -   Should have power backup, or UPS support
@@ -11,7 +11,7 @@
     -   Warning signs around perimeters
     -   Physical hazard areas
 -   Fencing/gate/cage
-    -   Fencing is the most common phyiscal security component
+    -   Fencing is the most common physical security component
     -   Example
         -   United States Geological Physical Security Handbook 440-2H
         -   http://bit.ly/2oDQtCc
@@ -26,14 +26,14 @@
 -   Secure cabinets/enclosures
 -   Protected distribution/Protected cabling
     -   PDS or Protected Distribution Systems
-    -   Protection of wireline and optical fiber PDS to tranmit unencrypted information
-    -   National Security Telecommunication and Information Security Instruction (NSTISSI) No. 7003 standardized PDSs to tranmit unencrypted National Security Information
-    -   Stress the need for continued phyiscal security integrity
+    -   Protection of wireline and optical fiber PDS to transmit unencrypted information
+    -   National Security Telecommunication and Information Security Instruction (NSTISSI) No. 7003 standardized PDSs to transmit unencrypted National Security Information
+    -   Stress the need for continued physical security integrity
 -   Airgap
 -   Mantrap
 -   Faraday cage
     -   Time for the tin foil hat
-    -   Side-channel attack is a form of reverse enginneering in which circuitry leaks EM fields making it possible for capture. The attacker is able to deduce the information or data that is being processed.
+    -   Side-channel attack is a form of reverse engineering in which circuitry leaks EM fields making it possible for capture. The attacker is able to deduce the information or data that is being processed.
     -   van Eck phreaking
     -   Embedded System
         -   Types
@@ -101,13 +101,13 @@
     -   Photo-sensitive detects using lasers and light sensor
     -   Passive Infrared or PiR using abrupt changes in the infrared energy.
 -   Logs
-    -   Vistor access
+    -   Visitor access
         -   Being able to uniquely identify and record individual's access 24/7
     -   Event monitoring
     -   Log retention for auditing or review purposes
     -   Securely storing logs
 -   Infrared detection
-    -   Most IR bem sensors come with one to three beams
+    -   Most IR beam sensors come with one to three beams
     -   More beams, larger coverage area or creating taller beam that is harder to bypass
 -   Key management
     -   Key falling into the hands of an unauthorized
