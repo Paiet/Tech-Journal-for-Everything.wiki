@@ -26,7 +26,7 @@
         -   Variables are populated from the command line
         -   Unnamed become $1, $2, etc
         -   Can be named
-            -   `NAME="Don"`
+            -   `NAME="Nicholas"`
 
 #### Variable Examples
 
