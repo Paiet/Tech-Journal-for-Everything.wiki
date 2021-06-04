@@ -37,3 +37,17 @@ Disk Management & Disk Creation Disk Management & Disk Creation
 -   Create new simple volume. Note: rt click on disk check out properties
 
 ** PowerShell cmdlets** https://docs.microsoft.com/en-us/powershell/module/iscsi/?view=win10-ps
+
+### Configure iSCSI Target and Initiator Pt 2
+
+On SVR02 go to initiator properties
+
+-   Target Tab
+    -   Typer SVR01
+    -   Done
+-   Go to Volumes and Devices Tab
+    -   Select Auto Configure
+    -   Show disk management
+    -   Go to SVR01 show iSCSI page and connection and properties.
+
+Internet Storage Name Service (iSNS) https://tools.ietf.org/html/rfc4171 Automatic discovery Service for large enviroments, offereing zones, groups, auto changes based on database.
