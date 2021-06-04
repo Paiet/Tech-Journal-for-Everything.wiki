@@ -78,3 +78,55 @@ Enable Single Root I/O Virtualization
 -   This option is only available when creating new switch, no editing
 -   Relaunch Virtual switch manager & edit PLAB-Internet
 -   Change from Private network to Internal network `Enable -NetAdapterSriov -Name "Ethernet1"` https://docs.microsoft.com/en-us/powershell/module/netadapter/enable-netadaptersriov?view=win10-ps
+
+### NIC Teaming
+
+Configure NIC teaming in VMs
+
+-   There are two ways to enable Virtual NIC Teaming:
+
+1.  In the Hyper-V Manager, in the settings for the VM, select the VM's NIC and the Advanced Settings item, then enable the checkbox for NIC Teaming in the VM.
+2.  Run the following Windows PowerShell cmdlet in the host with elevated (Administrator) privileges. `Set-VMNetworkAdapter -VMName <VMName> -AllowTeaming On`
+
+Active/Active, Active/Passive & Dependent/Independent https://gallery.technet.microsoft.com/Windows-Server-2016-839cb607
+
+-   Teaming within a VM is only supported up to 2NICs whereas 32 in harware.
+-   Switch emebedded teaming SCVMM in 2016
+-   Why use in VM?? Maybe to aggreagte bandwidth or leverage SRI/OV.
+-   Teams created in a VM can only run in Switch Independent configuration & Address hash
+-   Teaming in the VM does not affect Live Migration. The same rules exist for Live Migration whether or not NIC teaming is present in the VM.
+
+Teaming modes: Switch Independent
+
+-   This is the default option.
+-   Using different Switches for each NIC in the team is not required but is possible.
+-   No configuration on the switch is required.
+
+** Note: Both Static Teaming and LACP are Switch Dependent modes**
+
+```
+**Static Teaming**
+* Configuration is required on the switches & computer to identify links that make up the team.
+
+**LACP** Link Aggregation Control Protocol (Dynamic Teaming)
+
+```
+
+-   Dynamically identifies links between the computer and specific switches.
+
+Load Balancing Modes:
+
+Hyper-V port - Each vmNIC has its own MAC address which is the ID used to distribute traffic between team members. - Works well VMs with similar loads.
+
+Address Hash -Creates hash based on info such as the source & destination IP port, however you can specify only IP or MAC. - Helps reduce out of sequence packet processing. - Not typically used with VMs.
+
+Dynamic
+
+-   Introduced in Server 2012R2 taking the best of the prior two.
+-   Outbound is based on address hash
+-   Inbound uses Hyper-V port methods
+-   Uses flowlets for outbound
+
+Create a Team via PowerShell `New-NetLbfoTeam -Name TeamName -TeamMembers Adaptername1, Adaptername2 -TeamingMode SwitchIndependent -LoadBalancingAlgorithm Dynamic`
+
+Links https://docs.microsoft.com/en-us/powershell/module/netlbfo/?view=win10-ps https://docs.microsoft.com/en-us/windows-server/networking/technologies/nic-teaming/Create-a-New-NIC-Team-on-a-Host-Computer-or-VM https://docs.microsoft.com/en-us/windows-server/networking/technologies/nic-teaming/nic-teaming-settings
