@@ -167,3 +167,23 @@ docker network create -d transparent NET02 Get-ContainerNetwork docker network l
 ### Specific range for NAT { "fixed-cidr" : "10.0.0.0/24" }
 
 ### Transparent { "bridge" : "none" }
+
+# High Availability Migration Options Hyper-V Replica https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v/manage/set-up-hyper-v-replica https://blogs.technet.microsoft.com/virtualization/2012/07/31/types-of-failover-operations-in-hyper-v-replicapart-ii-planned-failover/
+
+-   Asynchronous manual replication
+
+** Prerequisites** * Hyper-V installed on both Servers * Both servers behind the same firewall * Servers do not have to be part of a cluster * Servers are joined to the same Active Directory Domain Services (AD DS) * Servers use Kerberos based authentication, unencrypted communication.
+
+-   Advanced options available:
+    -   Configure firewall settings if on different networks
+    -   Traffic encryption is possible with certificate implementation
+    -   Clusters can be used if Hyper-V Replica Broker role and client access point name are configured
+    -   Extended Replication if additional replicas are desired
+
+Implement Hyper-V Replica
+
+-   Configure Destination Server firewall rules for inbound traffic on destination server `Enable-NetFirewallRule -displayname "hyper-v replica http listener (tcp-in)"` `Enable-NetFirewallRule -displayname "hyper-v replica https listener (tcp-in)"`
+
+-   On Destination server, rt click VM and select "Enable Replication" `Set-VMReplication -replication enabled $true` -allowedauthenticationtype kerberos `-replicationallowedfromanyserver $true` -defaultstorageloaction d:\replicas
+
+-   Enable Replication on source Server by rt clicking on the server in Hyper-V manager.
