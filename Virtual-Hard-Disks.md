@@ -28,3 +28,7 @@ PowerShell2 cmdltes to do the same thing
 -   Storage PowerShell module `mount-diskimage -imagepath C:\temp\VHD1.vhd`
 
 -   Hyper-V PowerShell module `mount-VHD -path C:\temp\VHD1.vhd`
+
+Storage Spaces is integrated with failover clustering, which allows it to deliver continuously available service deployments. [ ]expand storage pools [ ]configure Tiered Storage DemoPool creation with wizard as well as PowerShell
+
+`New-Volume -StoragePoolFriendlyName "DemoPool" -FriendlyName "Simple1" -Size 2GB -ResiliencySettingName "Simple" -FileSystem NTFS -AccessPath "S:" -ProvisioningType Thin` td
