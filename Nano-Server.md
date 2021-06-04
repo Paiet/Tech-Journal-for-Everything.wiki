@@ -51,3 +51,22 @@ New-NanoServerImage -Edition Standard -MediaPath z:\ -Basepath `
 
 `\
 `
+
+### Nano Server pt 3
+
+```
+Mount new .vhd
+bcdboot X:\windows where X= mounted Volume
+Launch Hyper-V Manager to create a new VM
+Log in and configure networking
+Limited keyboard keys use up and down arrows, esc for back, F4 to toggle F10 routing table, F11 IPv4 settings, and F12 IPv6 Settings
+Tab and Shift Tab to navigate2
+Note: limited firewall rule set
+Modify Firewall to allow ping:
+File and Printer Sharing (SMB-In)
+File and Printer Sharing (Echo Request - ICMPv4-In)
+
+```
+
+`\
+`
