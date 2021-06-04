@@ -187,3 +187,31 @@ Implement Hyper-V Replica
 -   On Destination server, rt click VM and select "Enable Replication" `Set-VMReplication -replication enabled $true` -allowedauthenticationtype kerberos `-replicationallowedfromanyserver $true` -defaultstorageloaction d:\replicas
 
 -   Enable Replication on source Server by rt clicking on the server in Hyper-V manager.
+
+Implement Live Migration, including Shared Nothing Live Migration https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v/deploy/set-up-hosts-for-live-migration-without-failover-clustering Live migration migrates memory and system state information whereas Hyper-V Replica uses .vhd (x) files. PowerShell
+
+```
+Enable-VMMigration
+Set-VMMigrationnetwork xxx.xxx.xxx.xxx
+Set-VMHost -VirtualMachineMigrationAuthenticationType Kerberos
+Set-VMHost -VirtualMachineMigrationPerformanceOptionSMBtransport
+
+```
+
+** Hyper-V Manager**
+
+-   In the Action pane, click Hyper-V Settings >>Live Migrations.
+-   In the Live Migrations pane, check Enable incoming and outgoing live migrations.
+-   Under Simultaneous live migrations, specify a different number if you don't want to use the default of 2.
+-   Under Incoming live migrations, if you want to use specific network connections to accept live migration traffic, click Add to type the IP address information. Otherwise, click Use any available network for live migration. Click OK.
+-   To choose Kerberos and performance options, expand Live Migrations and then select Advanced Features.
+-   If you have configured constrained delegation, under Authentication protocol, select Kerberos.
+-   Under Performance options, review the details and choose a different option if it's appropriate for your environment.
+-   Click OK.
+-   Select the other server in Hyper-V Manager and repeat the steps. Initiate Failover `Move-VM LMTest TestServer02 -IncludeStorage -DestinationStoragePath D:\LMTest`
+
+Configure CredSSP or Kerberos authentication protocol https://blogs.technet.microsoft.com/virtualization/2017/02/01/live-migration-via-constrained-delegation-with-kerberos-in-windows-server-2016/ Credentail Security Support Provider (CredSSP) Must be logged on to destination server for successful migration For Kerberos Constrained Delegation must be configured:
+
+-   Launch users and computers on domain controller.
+-   Rt click on both systems > properties > delegation > trust this computer >specify computer
+    -   Select cifs and Microsoft Virtual System Migration Service
