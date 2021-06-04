@@ -27,7 +27,7 @@ Docker: What is Docker?
 
 - Provide 4 GB min of RAM #Disable Dynamic Memory Set-VMMemory -VmName SVR02 -StartupBytes 4GB ` -DynamicMemoryEnabled $false
 
- -Assign 2 Virtual Processors Set-VMProcessor -VMName SVR02 -Count 2
+- Assign 2 Virtual Processors Set-VMProcessor -VMName SVR02 -Count 2
 
 - Enable MAC Address spoofing Set-VMNetworkAdapter -VMName SVR02 -name "Ethernet2" -MacAddressSpoofing
 
@@ -42,3 +42,119 @@ Docker: What is Docker?
 - Launch administrative CMD Docker --help
 
 - Verify system is up to date with sconfig
+
+Getting Started with Windows Containers Pt 3 https://docs.docker.com/engine/reference/run/#foreground https://hub.docker.com https://docs.microsoft.com/en-us/virtualization/windowscontainers/deploy-containers/system-requirements docker run -it microsoft/windowsservercore cmd #If tag is not specified latest will be applied docker tag imagename:tag #Exit will stop this container because it was launched in interactive mode. #Ctrl+PQ will let me disconnect from the container altho it is still running. Crtl + PQ #to view running containers docker ps or docker container ls docker stop <ID or Name> docker ps docker ps -a to view all containers docker start <ID or Name> docker ps
+
+#To name a container docker run -it --name svr01 microsoft/nanoserver cmd docker ps docker stop svr01 docker rm svr01 (-F) will force to remove if container is running /docker container rm svr01 docker ps docker ps -a
+
+docker run -d microsoft/nanoserver ping -t 8.8.8.8
+
+Exec will allow to connect and interact with container
+======================================================
+
+docker exec -it <name> cmd hostname exit docker ps #Inspect will provide. jason info about container docker inspect <ID or Name> #Let's compare Server containers to Hyper-v containers docker run -d --name svr01 microsoft/nanoserver ping -t 8.8.8.8 docker run -d --name svr02 microsoft/nanoserver ping -t 8.8.8.8 #On Container host run Get- Process ping #To create a Hyper-V container use docker run -d --name svr03 --isolation=hyperv microsoft/nanoserver ping -t 8.8.8.8 #On Container host run Get- Process ping
+
+Tag an image
+============
+
+#If tag is not specified latest will be applied docker tag imagename:tag
+
+Create custom image (manual) docker run -it microsoft/nanoserver powershell #In PowerShell New-Item -ItemType file -Name demo.txt -Value "Zach wuz here" #Hit `Ctrl + PQ` docker ps docker stop <container name or ID> docker commit <container name or ID> <image_name>:<tag> docker history <image_name>:<tag>
+
+Tag an image
+============
+
+#If tag is not specified latest will be applied docker tag imagename:tag
+
+Create custom image (manual) docker run -it microsoft/nanoserver powershell #In PowerShell New-Item -ItemType file -Name demo.txt -Value "Zach wuz here" #Hit `Ctrl + PQ` docker ps docker stop <container name or ID> docker commit <container name or ID> <image_name>:<tag> docker history <image_name>:<tag>
+
+Configure Docker start-up options https://docs.docker.com/edge/engine/reference/commandline/dockerd/#daemon-configuration-file The .json file does not exist by default but one can be created and saved. The default location of the configuration file on Windows is %programdata%\docker\config\daemon.json. The --config-file flag can be used to specify a non-default location
+
+Create new container images using Dockerfile A Docker image consists of read-only layers each of which represents a Dockerfile instruction. The layers are stacked and each one is a delta of the changes from the previous layer.
+
+Benefits:
+
+-   Storing container images as code.
+-   Rapid and precise recreation of container images for maintenance and upgrade purposes.
+-   Continuous integration between container images and the development cycle.
+-   Dockerfile -- a text file containing the instructions needed to create a new container image. These instructions include identification of an existing image to be used as a base, commands to be run during the image creation process, and a command that will run when new instances of the container image are deployed.
+-   Docker build - the Docker engine command that consumes a Dockerfile, and triggers the image creation process. The build is run by the Docker daemon, not by the CLI. Warning: Do not use your root directory, /, as the PATH as it causes the build to transfer the entire contents of your hard drive to the Docker daemon. Launch administrative PowerShell on th econtiner host and create a directory such as web, I'll put mine ont the root of C.
+
+Create custom image (automated with docker file)
+================================================
+
+https://docs.microsoft.com/en-us/virtualization/windowscontainers/manage-docker/manage-windows-dockerfile#escape-character
+
+```
+
+mkdir py
+cd py
+New-Item -ItemType file -Name Dockerfile
+Open Dockerfile with notepad
+* customize your Dockerfile
+* Save docker file
+* run docker build from directory where Dockerfile is stored.
+# Show Docker build --help
+#look at the tag -t switch
+docker build -t sample .
+
+**manage Resource Control**
+docker run --help
+#Note cpu and memory ucl
+docker run -it --memory 1g --cpu percent 30 microsoft/nanoserver
+
+Resource links:
+Dockerfile on Windows
+https://docs.microsoft.com/en-us/virtualization/windowscontainers/manage-docker/manage-windows-dockerfile
+Automating Builds and Saving Images
+https://docs.microsoft.com/en-us/virtualization/windowscontainers/quick-start/quick-start-images
+Dockerfile reference
+https://docs.docker.com/engine/reference/builder/
+Best practices for writing Dockerfiles
+https://docs.docker.com/develop/develop-images/dockerfile_best-practices/
+
+```
+
+`\
+`
+
+## Manage Container Data Volumes Create folder with sample files off root of container host
+
+docker run -it -v C:\hostfolder:C:\containerfolder microsoft/nanoserver powershell
+ls
+ls .\containerfolder\
+cd .\containerfolder\
+New-Item -ItemType file -Name test3.txt -value "Cherokee was here"
+ls
+#Verify third file on container host
+#Exit container with
+exit
+cls
+docker ps
+docker ps -a
+docker rm <container name or id>
+docker ps -a
+ls C:\hostfolder\
+#Create a Data Volume
+Create folder named watersamples
+docker run -it -v C:\watersamples:c:\containerfolder microsoft/nanoserver powershell
+ls
+New-Item -ItemType file -Name 10-23-18 -Value "water report info"
+Ctrl+ PQ
+#Rerun previous command with up arrow
+docker run -it -v C:\watersamples:c:\containerfolder microsoft/nanoserver
+ls
+ls .\containerfolder\
+docker volume ls
+docker volume --help
+docker ps 
+docker ps -q
+docker rm -f $(docker ps -q)
+cls
+docker volume rm watersamples
+docker volume ls
+
+
+
+
+
