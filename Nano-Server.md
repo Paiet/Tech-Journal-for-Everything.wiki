@@ -70,3 +70,20 @@ File and Printer Sharing (Echo Request - ICMPv4-In)
 
 `\
 `
+
+### Nano Server pt 4
+
+Show link and discuss updates and servicing packages https://docs.microsoft.com/en-us/windows-server/get-started/manage-nano-server
+
+-   To add Nano to trusted hosts
+
+```
+Set-Item wsman:\locathost\client\trustedhosts -Value 10.0.x.x
+  $cred = Get-Credential 10.0.x.x\administrator
+  Enter-PSSession -ComputerName 10.0.x.x -Credential $cred
+
+```
+
+Roles and Features: Traditional cmdlets like Get-WindowsFeature or Install-WindowsFeature Alternatively, you install packages. Note: limited cmdlets, similiar to limited firewall rules. $Psversion table
+
+Show Nano Server Image Builder: ADK prereq https://www.microsoft.com/en-us/download/details.aspx?id=54065
