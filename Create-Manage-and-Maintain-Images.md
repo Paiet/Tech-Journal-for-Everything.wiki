@@ -1,0 +1,3 @@
+### Create Manage and Maintain Images
+
+[ ]Plan for Windows Server virtualization Convert physical drives to virtual drives with below link or third party tool such as Veeam. https://docs.microsoft.com/en-us/previous-versions/technet-magazine/ff458344(v=msdn.10) [ ]assess virtualization workloads using the Microsoft Assessment and Planning (MAP) Toolkit https://www.microsoft.com/en-us/download/details.aspx?id=7826 [ ]determine considerations for deploying workloads into virtualized environments
