@@ -58,7 +58,3 @@ Permission Chart: http://www.ntfs.com/ntfs-permissions-file-folder.htm Show acce
         -   You can even clear them out to remove the group
         -   Go to Customer Form folder to disable inheritance and note Security Tab/ Advanced/Disable inheritance/ Remove all inherited Permissions
         -   Note no System accounts avail for that resource
-
-### File and Folder Permissions
-
-Pick up looking at NTFS permissions then discuss SMB and NFS. Explicit inheritance share access
