@@ -28,3 +28,53 @@ Clientside
 -   Perfect for licencing for firewall compliance
 -   Note spoofing option used for some load balancing options
 -   Default is dynamic
+
+### Configure Virtual NICs Pt 2
+
+Recap:
+
+```
+#Advanced Features
+Set-VMNetworkAdapter
+-MacAddressSpoofing
+-RouterGuard
+-PortMirroring -Destination/Source
+-DeviceNaming
+
+```
+
+Introduce optimize network performance Configure virtual machine queue (VMQ)
+
+-   Virtual Functions assist traffic flow.
+-   Reduces overhead and increases throughput by sorting packets within the physical Ethernet Controller & spreading the workload amongst multiple CPU cores. https://www.intel.com/content/www/us/en/ethernet-products/converged-network-adapters/io-acceleration-technology-vmdq.html
+
+Enable Remote Direct Memory Access (RDMA) on network adapters bound to a Hyper-V virtual switch using Switch Embedded Teaming (SET) Switch Embedded Teaming-a Hyper-V only variation on the NIC Teaming concept. It enables you to create a switch that is teamed without first creating the team in Windows Server.
+
+```
+# Enable SET during switch creation
+New-VMSwitch -EnableEmbeddedTeaming $True -NetAdapter "NIC1", "NIC2"
+
+```
+
+Remote Direct Memory Access-a network transmission method that sends large amounts of data over the network with low latency and without processor intervention. Network adapters that support RDMA can transfer data directly to and from application memory without having to buffer it in the server.
+
+```
+help Enable-NetAdapterRDMA
+Get-NetAdapterRDMA
+Note all Flase
+#Enable RDMA
+Get-NetAdapterRDMA
+
+```
+
+Configure Bandwidth Management optimize network performance `Set-VMNetworkAdapter -VMName DC01 -MaximumBandwidth 200000000`
+
+Improving Network Performance by Using IPsec Task Offload https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd125367(v=ws.10)
+
+Enable Single Root I/O Virtualization
+
+-   Check For IPsecOffloadV2 in dev
+-   Allows the use phyical prpoperties availabe in some NICS such as caching or additional processing, drivers may be required.
+-   This option is only available when creating new switch, no editing
+-   Relaunch Virtual switch manager & edit PLAB-Internet
+-   Change from Private network to Internal network `Enable -NetAdapterSriov -Name "Ethernet1"` https://docs.microsoft.com/en-us/powershell/module/netadapter/enable-netadaptersriov?view=win10-ps
