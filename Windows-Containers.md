@@ -120,7 +120,7 @@ https://docs.docker.com/develop/develop-images/dockerfile_best-practices/
 
 ## Manage Container Data Volumes Create folder with sample files off root of container host
 
----
+```
 
 docker run -it -v C:\hostfolder:C:\containerfolder microsoft/nanoserver powershell
 ls
@@ -156,7 +156,7 @@ cls
 docker volume rm watersamples
 docker volume ls
 
----
+```
 
 
 
