@@ -49,3 +49,85 @@ Configure WinRM WinRM overview https://technet.microsoft.com/en-us/library/dn2
 -   Launch PowerShell
 -   See Below for WinRS
 -   To list all the WinRM listeners, run this command: `Winrm en`
+
+`winrs -r:SVR02 -ad -u:administrator -p: ipconfig /all`
+
+-   Discuss this technology `winrs.exe` https://technet.microsoft.com/en-us/library/hh875630(v=ws.11).aspx Can run commands on remote machines `winrs -?`
+
+** Use group Policy to configure WinRM**
+
+-   gpedit.msc
+-   Computer\Windows Remote Management and Windows Remote Shell
+-   Configuration\Administrative Templates\Windows Components
+-   You have to add a computer to the trusted hosts list if in a Workgroup or different domain. `Get-Item wsman:\localhost\Client\TrustedHosts`
+
+'$server = 'core.democo.com'' 'Set-Item wsman:\localhost\Client\TrustedHosts -Value $server'
+
+'winrm set winrm/config/client '@{TrustedHosts="dc01"}''
+
+Enable-PSRemoting
+
+1.  Starts the Windows Remote Management (WinRM) service and sets it for automatic startup
+2.  Creates a listener to accept remote requests on any IP address
+3.  Enables a firewall exception for WS-Management
+4.  Makes some additional under-the-hood changes to support PowerShell remoting sessions and workflows
+
+-   If you run Enable-PSRemoting, you don't need to run winrm quickconfig
+
+PowerShell Help `get-help About_Remote_Troubleshooting`
+
+Invoke, one to many Sends queries serially up to 32 computers at a time.
+
+`Invoke-Command --name pc1, pc2, pc3 --ScriptBlock {Get-Process}` Send one cmdlet `Invoke-Command -ComputerName Mydesktop {Get-Service -Name Spooler}`
+
+Server Management Options Pt 3
+------------------------------
+
+Enter-PSSession, one to one Remoting
+
+-   New-PSSession -ComputerName (namegoeshere)
+-   Enter-PSSession -ComputerName (namegoeshere)
+-   ipconfig /all
+-   Get-PSSession
+-   Enter-PSSession -id X
+-   Exit-PSSession
+-   Get-PSSession | Disconnect-PSSession
+
+Group Policy: Computer Configuration\Policies\Administrative Templates\Windows Components\Windows Remote Management (WinRM)\WinRM Service
+
+Extra Links
+
+-   Netsh https://blogs.technet.microsoft.com/askds/2008/06/05/how-to-enable-remote-administration-of-server-core-via-mmc-using-netsh/
+
+-   Authentication: https://msdn.microsoft.com/en-us/library/aa384295(v=vs.85).aspx
+
+-   Troubleshooting link: https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_remote_troubleshooting?view=powershell-6&viewFallbackFrom=powershell-Microsoft.PowerShell.Core
+
+Remote Server Administration Tools (RSAT) https://www.microsoft.com/en-us/download/details.aspx?id=45520 Search RSAT for your OS for tools like Server Manager and MMCs
+
+Server Manager
+
+MMCs
+
+Windows Admin Center https://docs.microsoft.com/en-us/windows-server/manage/windows-admin-center/understand/windows-admin-center
+
+Configure Windows Firewall
+
+-   Let's look at the rules configured in the firewall
+-   Start > Administrative Tools Tile
+-   OR
+-   wf.msc
+-   Inbound rules
+-   Windows Remote Management (HTTP-in) check port # & explore
+
+firewall rules https://blogs.technet.microsoft.com/askds/2008/06/05/how-to-enable-remote-administration-of-server-core-via-mmc-using-netsh/
+
+-   MMC uses DCOM (Distributed Component Object Model) for remote management instead of WinRM. These Firewall rules are not enabled by default:
+    -   COM+ Network Access (DCOM-In)
+    -   Remote Event Log Management (NP-In)
+    -   Remote Event Log Management(RPC)
+    -   Remote Event Log Management (RPC-EPMAP) Set-NetFirewallRule -name compulsenetworkaccess-dcom-in -enabled True Set-NetFirewallRule -name remoteeventlogsvc-in-tcp -enabled True Set-NetFirewallRule -name remoteeventlogsvc-np-in-tcp -enabled True Set-NetFirewallRule -name remoteeventlogsvc-rpcss-tcp -enabled True
+
+`get-help *firewall*` `Get-NetFireWallRule` `Get-NetFireWallRule | Select-Object -Property name, displayname | where {$_.displayname -like "*Windows Remote Management*"}` `Enable-NetFirewallRule -Name WINRM-HTTP-In-TCP` `Enable-NetFirewallRule -Name WINRM-HTTP-In-TCP | Set-NetFirewallRule -Enabled:true`
+
+Final thoughts: Backwards compatibility https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/hh831456(v=ws.11)
