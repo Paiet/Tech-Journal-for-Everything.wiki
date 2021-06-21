@@ -17,3 +17,17 @@ Differential Cryptanalysis - a form of cryptanalysis applicable to symmetric key
 
 Integral Cryptanalysis - Similar to Differential Cryptanalysis, but uses a different technique. Uses sets or even multisets of chosen plaintexts of which part is held constant and another part varies through all possibilities.
 ```
+
+```
+How do we measure success:
+
+    Total break - attacker gets the key.
+    Global deduction - attacker discovers a functionally equivalent algorithm for encryption and decryption, but without learning the key.    
+    Instance (local) deduction - attacker discovers additional plaintexts (or ciphertexts) not previously known.
+    Information deduction - attacker gains some information about plaintexts (or ciphertexts) not previously known.
+    Distinguishing algorithm - attacker can distinguish the cipher from a random permutation.
+
+Password cracking and Rainbow Tables -
+
+http://project-rainbowcrack.com/table.htm
+```
