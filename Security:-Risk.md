@@ -1,7 +1,7 @@
 -   What is Risk?
 
     -   Chance of Loss we take in the course of doing business!
-        -   e.g. ITProTV as a new business -- we need you to like it.
+        -   e.g. as a new business -- we need you to like it.
     -   At a technical level, risk are the chance we take in using a product in our business.
         -   e.g. choosing one OS over another, choosing one hardware over another.
     -   Risk Types:
