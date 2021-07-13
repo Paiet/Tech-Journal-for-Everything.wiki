@@ -1,4 +1,4 @@
-5.1 Analyze a scenario and determine the corresponding OSI layer
+OSI Layer
 ----------------------------------------------------------------
 
 -   Layer 1 -- Physical
