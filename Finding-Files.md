@@ -26,7 +26,7 @@
         -   Find files larger than 20MB
         -   `find /usr -size +20M`
     -   Search by User ID
-        -   `find /home/dpezet -user dpezet`
+        -   `find /home/nicholas -user nicholas`
     -   Additional options
         -   `-not` and `-or`
         -   `-ls`
