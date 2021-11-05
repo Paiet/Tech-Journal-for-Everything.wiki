@@ -160,7 +160,7 @@
     -   Changes take effect immediately without restarting the services
         -   Rules are not cached
 
-#### Can you give us an example of how we could use it?
+#### I'll give ya an example of how you could use it!
 
 * * * * *
 
@@ -181,7 +181,7 @@
         -   `vi /etc/hosts.deny`
             -   `ALL : ALL`
 
-#### Can we allow access to more than one service at a time?
+#### You can also allow access to more than one service at a time!
 
 * * * * *
 
@@ -215,6 +215,7 @@
     -   twist
         -   Launches an executable in place of the service
         -   `vsftpd : ALL : twist /bin/echo "Your connection attempt has been logged."`
+
 # Network Security with iptables
 ## 4.2 Network Security with *iptables*
 ------------------------------------
@@ -313,6 +314,7 @@
 -   Statistics can be monitored with the *watch* command
     -   `iptables -vnL --line`
     -   `watch -n 0.5 iptables -vnL`
+
 # 3.  Network Security with firewalld
 ## 4.3 Network Security with *firewalld*
 -------------------------------------
